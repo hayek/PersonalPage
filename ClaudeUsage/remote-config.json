@@ -1,5 +1,5 @@
 {
-  "testFlightUnlockBuilds": ["102"],
+  "testFlightUnlockBuilds": [],
   "alerts": [
     {
       "enabled": true,
