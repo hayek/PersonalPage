@@ -23,6 +23,16 @@
    "lede": "O autocarro da Carris Metropolitana que apanha todos os dias, num só painel: os minutos até chegar à sua paragem e onde está agora no percurso.",
    "coverage": "Carris Metropolitana, a rede de autocarros dos municípios à volta de Lisboa. A Carris, os autocarros da própria cidade de Lisboa, ainda não está incluída.",
    "source": "Carris Metropolitana (CC BY 4.0)"
+  },
+  "porto": {
+   "name": "Porto",
+   "in_name": "no Porto",
+   "title": "Autocarros STCP em tempo real no Porto | A minha paragem",
+   "description": "Chegadas em tempo real dos autocarros da STCP no Porto e onde está cada autocarro agora. Grátis para iPhone, iPad, Mac, Apple Watch e Apple TV.",
+   "h1": "Autocarros em tempo real no Porto",
+   "lede": "O autocarro da STCP que apanha todos os dias, num só painel: os minutos até chegar à sua paragem e onde está agora no percurso.",
+   "coverage": "Autocarros da STCP no Porto e nos concelhos vizinhos de Matosinhos, Maia, Gondomar, Valongo, Vila Nova de Gaia e Vila do Conde.",
+   "source": "STCP – Serviço de Transportes Colectivos do Porto, E.I.M., S.A. (dados GTFS, CC BY 4.0)"
   }
  }
 }
