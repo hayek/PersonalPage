@@ -11,6 +11,13 @@
    which moves the next one here. */
 const BLOG_POSTS = [
     {
+        slug: 'claude-usage-credits-expire',
+        title: 'Claude usage credits now expire after 12 months',
+        date: '2026-12-10',
+        tags: ['news', 'limits', 'credits'],
+        excerpt: 'Usage credits bought on or after December 7, 2026 expire 12 months after purchase; credits bought earlier don\'t. Who it covers, the country exceptions, and where to see your dates.',
+    },
+    {
         slug: 'free-full-reset-expires-dec-10',
         title: 'Your free full Claude reset expires December 10',
         date: '2026-11-26',
