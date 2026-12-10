@@ -4,6 +4,22 @@
     {
       "enabled": true,
       "startDate": null,
+      "endDate": "2026-12-13",
+      "startHour": null,
+      "endHour": null,
+      "days": null,
+      "timezone": null,
+      "icon": "creditcard.fill",
+      "badgeIcon": "creditcard.fill",
+      "severity": "medium",
+      "text": "Claude usage credits now expire after 12 months",
+      "dashboardText": "Usage credits you buy on or after Dec 7 expire 12 months after purchase. Credits bought earlier don't expire. Check your dates in Settings › Usage. Tap to read more.",
+      "url": "https://amirhayek.dev/ClaudeUsage/blog/claude-usage-credits-expire.html",
+      "type": "news"
+    },
+    {
+      "enabled": true,
+      "startDate": null,
       "endDate": "2026-12-01",
       "startHour": null,
       "endHour": null,
