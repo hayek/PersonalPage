@@ -11,6 +11,13 @@
    which moves the next one here. */
 const BLOG_POSTS = [
     {
+        slug: 'claude-duet-out-of-preview',
+        title: 'Claude Duet is out of preview: what it means for your limits',
+        date: '2026-12-12',
+        tags: ['news', 'limits', 'offers'],
+        excerpt: 'Claude Duet is now on every Pro, Max, Ultra and Team plan in 153 countries. Its background work counts toward your weekly limit, preview resets expire December 15, and the $500-a-week credit goes only to select US accounts.',
+    },
+    {
         slug: 'claude-usage-credits-expire',
         title: 'Claude usage credits now expire after 12 months',
         date: '2026-12-10',
