@@ -4,6 +4,22 @@
     {
       "enabled": true,
       "startDate": null,
+      "endDate": "2026-12-17",
+      "startHour": null,
+      "endHour": null,
+      "days": null,
+      "timezone": null,
+      "icon": "gauge.with.dots.needle.67percent",
+      "badgeIcon": "gauge.with.dots.needle.67percent",
+      "severity": "medium",
+      "text": "Claude Duet is out: what it means for your limits",
+      "dashboardText": "Claude Duet is now on Pro, Max, Ultra and Team in most countries. Its background work counts toward your weekly limit, and preview limit resets expire Dec 15. The $500/week Duet credit is only for select US accounts. Tap to read more.",
+      "url": "https://amirhayek.dev/ClaudeUsage/blog/claude-duet-out-of-preview.html",
+      "type": "news"
+    },
+    {
+      "enabled": true,
+      "startDate": null,
       "endDate": "2026-12-13",
       "startHour": null,
       "endHour": null,
