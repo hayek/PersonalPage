@@ -11,6 +11,13 @@
    which moves the next one here. */
 const BLOG_POSTS = [
     {
+        slug: 'gpt-6-3-astra-reviews',
+        title: 'GPT-6.3 Astra is out: what reviewers say, and what it means for your Codex limit',
+        date: '2026-12-13',
+        tags: ['news', 'models', 'codex', 'limits'],
+        excerpt: 'OpenAI released GPT-6.3 Astra on December 11 with 3x the usage of GPT-6.2 Astra on Plus, Pro and Business. What popular YouTube reviewers found, and what it does to your Codex limit.',
+    },
+    {
         slug: 'claude-duet-out-of-preview',
         title: 'Claude Duet is out of preview: what it means for your limits',
         date: '2026-12-12',
