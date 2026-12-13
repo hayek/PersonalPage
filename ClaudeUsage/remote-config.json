@@ -4,6 +4,22 @@
     {
       "enabled": true,
       "startDate": null,
+      "endDate": "2026-12-15",
+      "startHour": null,
+      "endHour": null,
+      "days": null,
+      "timezone": null,
+      "icon": "sparkles",
+      "badgeIcon": "sparkles",
+      "severity": "low",
+      "text": "GPT-6.3 Astra is out, with 3x the usage",
+      "dashboardText": "OpenAI's new model is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise. Plus, Pro and Business get 3x the usage of GPT-6.2 Astra, but its new persistent mode can use a lot more tokens. Tap to read more.",
+      "url": "https://amirhayek.dev/ClaudeUsage/blog/gpt-6-3-astra-reviews.html",
+      "type": "news"
+    },
+    {
+      "enabled": true,
+      "startDate": null,
       "endDate": "2026-12-17",
       "startHour": null,
       "endHour": null,
