@@ -15,8 +15,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy — Usage for Claude + ChatGPT</title>
-    <meta name="description" content="What Usage for Claude + ChatGPT collects, what it never collects, and how to delete it.">
+    <title>Privacy Policy — Usage for Claude, GPT &amp; Gemini</title>
+    <meta name="description" content="What Usage for Claude, GPT &amp; Gemini collects, what it never collects, and how to delete it.">
     <link rel="canonical" href="https://amirhayek.dev/ClaudeUsage/privacy/">
     <link rel="icon" type="image/png" href="../Assets/Favicon/favicon-96x96.png" sizes="96x96" />
     <link rel="apple-touch-icon" sizes="180x180" href="../Assets/Favicon/apple-touch-icon.png" />
@@ -132,17 +132,17 @@
 <body>
 <main class="page">
 
-    <p class="eyebrow">Usage for Claude + ChatGPT</p>
+    <p class="eyebrow">Usage for Claude, GPT &amp; Gemini</p>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated 26 November 2026</p>
+    <p class="updated">Last updated 15 December 2026</p>
 
     <div class="lede">
-        <p><strong>Your accounts stay between you and Anthropic or OpenAI.</strong> You sign in to Claude or ChatGPT inside the app, and your usage is read straight from them by your own device. We run no server in the middle, and we never see your password or your session.</p>
+        <p><strong>Your accounts stay between you and Anthropic, OpenAI or Google.</strong> You sign in to Claude, ChatGPT or Gemini inside the app, and your usage is read straight from them by your own devices. We run no server in the middle, and we never see your password or your sign-in.</p>
         <p><strong>Your usage history is yours.</strong> It is kept on your device and, if you use iCloud, in your own private iCloud database — which we cannot read.</p>
         <p><strong>No advertising, no tracking, no data for sale.</strong> No advertising identifier is read, no tracking permission is asked for, and nothing you do here goes to an ad network or a data broker.</p>
     </div>
 
-    <p>Usage for Claude + ChatGPT ("the app", formerly Usage for Claude) is made by Amir Hayek ("we"). It is an independent app and is not affiliated with, endorsed by, or certified by Anthropic or OpenAI. This policy explains what the app collects, what it deliberately never collects, who else is involved, and how to delete what exists. It covers the Mac app, the iPhone and iPad app, the Apple Watch app and all of their widgets.</p>
+    <p>Usage for Claude, GPT &amp; Gemini ("the app", formerly Usage for Claude + ChatGPT and Usage for Claude) is made by Amir Hayek ("we"). It is an independent app and is not affiliated with, endorsed by, or certified by Anthropic, OpenAI or Google. This policy explains what the app collects, what it deliberately never collects, who else is involved, and how to delete what exists. It covers the Mac app, the iPhone and iPad app, the Apple Watch app and all of their widgets.</p>
 
     <h2>Signing in to Claude</h2>
 
@@ -156,13 +156,35 @@
 
     <p>You can also add a ChatGPT account to see your Codex usage. You sign in on OpenAI's own sign-in page, shown in a secure system sign-in sheet, the same way other apps offer "Sign in with" a service. We never receive, and never ask for, your ChatGPT password.</p>
 
-    <p>That sign-in gives the app access tokens, which are stored in your device's <strong>Keychain</strong> on that device only. They are not synced to your other devices, and you sign in again on each device where you want the account. They are used for one thing: asking chatgpt.com for your own usage figures, directly from your device. The account list, meaning the name, email and plan shown for the account, syncs through iCloud Keychain like your Claude accounts, so your other devices can offer to sign in to it.</p>
+    <p>That sign-in gives the app two kinds of token. The refresh token, which keeps the sign-in alive, is stored in the <strong>Keychain</strong> of the device you signed in on and never leaves it. From version 4.5, that device also shares a short-lived access token through your iCloud Keychain, so your other devices, Apple Watch included, can read the account's usage without signing in again. The device you signed in on renews that access token as needed; your other devices only use it and never renew it. Earlier versions kept every token on one device only. All of it is used for one thing: asking chatgpt.com for your own usage figures, directly from your devices. The account list, meaning the name, email and plan shown for the account, syncs through iCloud Keychain like your Claude accounts.</p>
 
-    <p>What OpenAI does with those requests is covered by <a href="https://openai.com/policies/privacy-policy/">OpenAI's privacy policy</a>. Signing out of the account deletes its tokens from the device and asks OpenAI to revoke them.</p>
+    <p>What OpenAI does with those requests is covered by <a href="https://openai.com/policies/privacy-policy/">OpenAI's privacy policy</a>. Removing the account deletes its tokens from the device you remove it on and asks OpenAI to revoke them; every other device that signed in to it revokes its own sign-in when it sees the removal. An access token that was already shared stays valid until it expires on its own, so another device may still read the account's usage until then.</p>
+
+    <h2>Signing in to Google for Gemini (beta)</h2>
+
+    <p>You can also add a Google account to see your Gemini usage limits. You sign in on Google's own sign-in page, shown in a browser inside the app that keeps its own private storage, separate from Safari and from your Claude sign-in. We never receive, and never ask for, your Google password. On the Mac, so that Passwords and other password managers can fill in your email and password, the app may place its own text field over Google's: what you choose or type there is passed straight into Google's page. A password is held only in memory, for at most two minutes, and is never stored or logged.</p>
+
+    <p>That sign-in produces Google sign-in cookies. The app keeps only the small set of them it needs to read your Gemini usage, together with the browser identifier (user agent) the sign-in was made with, in your device's <strong>Keychain</strong>. Like your Claude sign-in, they sync through iCloud Keychain to your other devices, Apple Watch included, so they can read Gemini without signing in again. They are used for one thing: reading your own usage figures from Gemini's usage page. The app sends requests with them only to Gemini's usage page and to Google's own sign-in and sign-out addresses, directly from your devices. What Google sees is what it would see from a browser signed in to your account, and what it does with that is covered by <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+
+    <p>Removing a Gemini account first signs the app's sign-in out at Google, then deletes it from your iCloud Keychain on all your devices. This ends only the sign-in made inside the app, not your Google sign-in in your browser. Until Google confirms the sign-out — when it can't be reached, or when a device learns of the removal from another device and signs out its own copy — that device keeps the cookies it needs for the sign-out in its own Keychain, never synced and never leaving the device, and tries again when the app opens, for up to 7 days. Signing out at Google is still best effort whenever the connection is slow or fails: if Google can't be reached within those 7 days, or a device that was offline was restarted before the removal reached it, that device's copy of the sign-in stays valid at Google until Google expires it.</p>
+
+    <p>If the app's account sync is ever switched back to its older storage for maintenance, a Gemini account is kept in one extra iCloud Keychain item so that it can come back afterwards. Removing the account takes it out of that item, and signing out of all accounts deletes the item.</p>
+
+    <p>None of this reaches us.</p>
+
+    <h2>Antigravity accounts (beta), on the Mac</h2>
+
+    <p>On the Mac you can add your Google Antigravity quota. The app does not sign in to Google for this and never sees your Google password or sign-in. Instead, the Mac app can run a small helper script that you install yourself: the app shows you the script's full text, and it is saved only when you choose Save in a standard macOS Save panel, into the app's own scripts folder (<code>~/Library/Application Scripts/com.ClaudeUsage/</code>). The script does one thing: it runs Google's own Antigravity command-line tool, <code>agy</code>, which you installed and signed in to yourself, to read your Antigravity quota (<code>agy usage --json</code>). Before every run the app checks that the script is exactly the text it ships with, and it never runs a file that differs. The app reads no other file for this — not <code>agy</code>'s settings, not its sign-in — and sends nothing to Google for Antigravity. What <code>agy</code> itself exchanges with Google is between you and Google and is covered by Google's privacy policy.</p>
+
+    <p>What the app keeps from each reading is the percentages used and the reset times. These readings, together with your Mac's name (so your other devices can say which Mac they came from) and a random identifier the app creates for that Mac, sync through your own iCloud to your other devices, which only display them; they never run anything. They sync only while iCloud Sync is on in the app's settings; turning it off stops the sync and deletes this Mac's latest reading from your iCloud. No email address or Google account identifier is read or stored, because <code>agy</code> doesn't print one and the app never looks for one.</p>
+
+    <p>Removing the Antigravity account stops its readings; once the Mac that read it sees the removal, it deletes that account's latest reading from your iCloud. Its usage history is kept like any account's (see "What stays on your device"). The app cannot delete the helper script itself (macOS doesn't allow it): Settings → Accounts → Show Helper in Finder shows it so you can delete it. Without the app, the script does nothing on its own.</p>
+
+    <p>None of this reaches us.</p>
 
     <h2>What stays on your device</h2>
 
-    <p>Your usage history — the sessions, the weekly totals, the charts and the activity grid — is written to a private container on your device that the app and its widgets share. It keeps up to 365 days and older entries are pruned automatically. Your settings, your notification rules and your account list live there too.</p>
+    <p>Your usage history — the sessions, the weekly totals, the charts and the activity grid — is written to a private container on your device that the app and its widgets share. It keeps up to 365 days and older entries are pruned automatically. Your settings, your notification rules and your account list live there too. This includes the usage of your Claude, ChatGPT, Gemini and Antigravity accounts.</p>
 
     <p>If you are signed in to iCloud, history and settings also sync through <strong>your own private iCloud database</strong> and Apple's key-value store, so your Mac, iPhone and Apple Watch agree. That data belongs to your Apple Account and is handled by Apple under <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>. We have no access to it. If you are signed out of iCloud the app simply does not sync, and nothing else changes.</p>
 
@@ -183,9 +205,11 @@
 
     <p>What is sent is limited by an internal rule that the app's own tests enforce. It covers things like which screen or setting was used and the value it was set to, a category for a failure (an HTTP status, "network", "rate limited"), your device model, OS version, app version and region, and counts and buckets — your plan family, for example, rather than your account.</p>
 
-    <p>Two identifiers travel with that: a random <strong>install identifier</strong> created by the app, and an <strong>account hash</strong>. The account hash is the first 16 hexadecimal characters of a SHA-256 digest of the lowercased email of the account you are viewing, Claude or ChatGPT. It is one-way — the email cannot be recovered from it — and it exists so that when you write in about a problem, we can find the diagnostics for your own installation instead of guessing. <strong>Your email address itself is never sent to analytics.</strong></p>
+    <p>Two identifiers travel with that: a random <strong>install identifier</strong> created by the app, and an <strong>account hash</strong>. The account hash is the first 16 hexadecimal characters of a SHA-256 digest of the lowercased email of the account you are viewing, Claude, ChatGPT or Gemini. It is one-way — the email cannot be recovered from it — and it exists so that when you write in about a problem, we can find the diagnostics for your own installation instead of guessing. <strong>Your email address itself is never sent to analytics.</strong></p>
 
-    <p>What is <strong>never</strong> sent, in any event: your Claude or ChatGPT password, session cookies or access tokens, your email address in readable form, the text of anything you type into the app, or the contents of your Claude Code or Codex files.</p>
+    <p>For a Gemini sign-in, analytics records which of Google's sign-in steps was reached (for example "password" or "two-step verification") and how the attempt ended, never what you typed, your email, or any Google identifier. For Antigravity, analytics records which setup step was reached (for example "helper installed" or "first reading") and whether a reading worked or why not (for example "the Antigravity CLI isn't installed"), never your Mac's name, a file path, or any Google identifier.</p>
+
+    <p>What is <strong>never</strong> sent, in any event: your Claude, ChatGPT or Google password, session cookies, Google sign-in cookies or access tokens, your email address in readable form, the text of anything you type into the app, or the contents of your Claude Code or Codex files.</p>
 
     <p>No advertising identifier (IDFA) is read, no tracking permission is requested, and nothing is shared with advertising networks.</p>
 
@@ -219,6 +243,7 @@
             <tbody>
                 <tr><td>Anthropic (claude.ai)</td><td>Your Claude account and your usage figures</td><td>Requests from your device, signed in as you</td></tr>
                 <tr><td>OpenAI (chatgpt.com)</td><td>Your ChatGPT account and your Codex usage figures, if you add one</td><td>Requests from your device, signed in as you</td></tr>
+                <tr><td>Google (gemini.google.com, accounts.google.com)</td><td>Your Google account's sign-in and your Gemini usage figures, if you add one. Nothing for Antigravity: Google's own <code>agy</code> tool, which you installed, talks to Google itself</td><td>Requests from your devices, signed in as you</td></tr>
                 <tr><td>Apple (iCloud, Keychain, App Store, TestFlight)</td><td>Private sync, credential storage, payments, betas</td><td>Your history in your own private database; payment; beta participation</td></tr>
                 <tr><td>Google Firebase</td><td>Analytics, crash reports, performance</td><td>Diagnostics, purchases and subscription status, the install identifier and the account hash</td></tr>
                 <tr><td>GitHub</td><td>Feedback inbox and the earlier Codex beta sign-up</td><td>Only what you send from those forms</td></tr>
@@ -232,7 +257,8 @@
     <h2>Your choices and how to delete things</h2>
 
     <ul>
-        <li><strong>Sign out</strong> from the Accounts screen to delete the stored Claude session for that account. For a ChatGPT account, signing out also asks OpenAI to revoke its tokens.</li>
+        <li><strong>Sign out</strong> from the Accounts screen to delete the stored sign-in for that account. For a ChatGPT account, signing out also asks OpenAI to revoke its tokens. For a Gemini account, signing out first signs the app's sign-in out at Google.</li>
+        <li><strong>Remove an Antigravity account</strong> from the Accounts screen to stop its readings; the Mac that read it then deletes the account's latest reading from your iCloud. To delete the helper script, use Settings → Accounts → Show Helper in Finder and move it to the Trash.</li>
         <li><strong>Delete your history</strong> from Settings, on either platform. Deleting it removes the iCloud copy too.</li>
         <li><strong>Uninstall the app</strong> to stop all collection. Removing it from every device and deleting its iCloud data leaves nothing of yours on our side, because we hold nothing centrally.</li>
         <li><strong>Written to us?</strong> Email us and we will delete your feedback entry or your Codex beta sign-up.</li>
@@ -253,8 +279,8 @@
     <p>Questions about privacy, or a request about your own data: <a href="mailto:hayek_dev@icloud.com">hayek_dev@icloud.com</a>.</p>
 
     <footer>
-        <p><a href="/ClaudeUsage/">Usage for Claude + ChatGPT</a> · <a href="/ClaudeUsage/version-history.html">Version History</a> · <a href="/">amirhayek.dev</a></p>
-        <p style="margin-top:8px;">Independent third-party app · not affiliated with or endorsed by Anthropic or OpenAI.</p>
+        <p><a href="/ClaudeUsage/">Usage for Claude, GPT &amp; Gemini</a> · <a href="/ClaudeUsage/version-history.html">Version History</a> · <a href="/">amirhayek.dev</a></p>
+        <p style="margin-top:8px;">Independent third-party app · not affiliated with or endorsed by Anthropic, OpenAI or Google.</p>
     </footer>
 
 </main>
