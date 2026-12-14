@@ -370,5 +370,8 @@
       "dashboardText": "Claude's Free plan no longer shows a usage percentage. This only affects Free accounts — Pro, Max, Team, and Enterprise usage tracking is unaffected.",
       "url": null
     }
-  ]
+  ],
+  "antigravity": {
+    "enabled": true
+  }
 }
