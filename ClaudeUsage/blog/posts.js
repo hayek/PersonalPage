@@ -11,6 +11,13 @@
    which moves the next one here. */
 const BLOG_POSTS = [
     {
+        slug: 'claude-widgets',
+        title: 'Claude widgets: how to make them, and what they cost your limit',
+        date: '2026-12-14',
+        tags: ['news', 'limits', 'widgets'],
+        excerpt: 'Claude can now build Home Screen widgets on iPhone, iPad and Android (beta on Pro, Max and Ultra). How to add one, the 30-a-day cap per widget, and how widgets count toward your usage limit and credits.',
+    },
+    {
         slug: 'gpt-6-3-astra-reviews',
         title: 'GPT-6.3 Astra is out: what reviewers say, and what it means for your Codex limit',
         date: '2026-12-13',

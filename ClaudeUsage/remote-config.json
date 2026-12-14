@@ -3,6 +3,22 @@
   "alerts": [
     {
       "enabled": true,
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-16",
+      "startHour": null,
+      "endHour": null,
+      "days": null,
+      "timezone": null,
+      "icon": "square.grid.2x2.fill",
+      "badgeIcon": "square.grid.2x2.fill",
+      "severity": "medium",
+      "text": "Claude widgets: what they cost your limit",
+      "dashboardText": "Claude can now make Home Screen widgets on iPhone, iPad and Android. They count toward your usage limit, even with the app closed. Tap to read more.",
+      "url": "https://amirhayek.dev/ClaudeUsage/blog/claude-widgets.html",
+      "type": "news"
+    },
+    {
+      "enabled": true,
       "startDate": null,
       "endDate": "2026-12-15",
       "startHour": null,
