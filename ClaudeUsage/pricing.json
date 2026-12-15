@@ -1,6 +1,259 @@
 {
+  "google": {
+    "aliases": {
+      "gemini-3.1-pro-preview-customtools": "gemini-3.1-pro-preview",
+      "gemini-3.8-flash-medium": "gemini-3.8-flash",
+      "gemini-4-carbon-high": "gemini-4-carbon",
+      "gemini-4-carbon-low": "gemini-4-carbon",
+      "gemini-4-carbon-medium": "gemini-4-carbon",
+      "gemini-4-hydrogen-high": "gemini-4-hydrogen",
+      "gemini-4-hydrogen-low": "gemini-4-hydrogen",
+      "gemini-4-hydrogen-medium": "gemini-4-hydrogen",
+      "gemini-4-hydrogen-tiered-high": "gemini-4-hydrogen",
+      "gemini-4-hydrogen-xhigh": "gemini-4-hydrogen",
+      "gemini-4-neon-high": "gemini-4-neon",
+      "gemini-4-neon-low": "gemini-4-neon",
+      "gemini-4-neon-medium": "gemini-4-neon",
+      "gemini-4-neon-xhigh": "gemini-4-neon"
+    },
+    "rules": [
+      {
+        "cachedInputPerM": 0.2,
+        "displayName": "Gemini 4 Carbon",
+        "inputPerM": 4,
+        "outputPerM": 20,
+        "slug": "gemini-4-carbon"
+      },
+      {
+        "cacheWritePerM": 5.0,
+        "cachedInputPerM": 0.2,
+        "displayName": "Gemini 4 Carbon",
+        "effectiveFrom": "2027-01-12",
+        "inputPerM": 4,
+        "outputPerM": 20,
+        "slug": "gemini-4-carbon"
+      },
+      {
+        "cachedInputPerM": 0.15,
+        "displayName": "Gemini 4 Neon",
+        "inputPerM": 3,
+        "outputPerM": 15,
+        "slug": "gemini-4-neon"
+      },
+      {
+        "cacheWritePerM": 3.75,
+        "cachedInputPerM": 0.15,
+        "displayName": "Gemini 4 Neon",
+        "effectiveFrom": "2027-01-12",
+        "inputPerM": 3,
+        "outputPerM": 15,
+        "slug": "gemini-4-neon"
+      },
+      {
+        "cachedInputPerM": 0.075,
+        "displayName": "Gemini 4 Hydrogen",
+        "inputPerM": 1.5,
+        "outputPerM": 7.5,
+        "slug": "gemini-4-hydrogen"
+      },
+      {
+        "cacheWritePerM": 1.875,
+        "cachedInputPerM": 0.075,
+        "displayName": "Gemini 4 Hydrogen",
+        "effectiveFrom": "2027-01-12",
+        "inputPerM": 1.5,
+        "outputPerM": 7.5,
+        "slug": "gemini-4-hydrogen"
+      },
+      {
+        "cachedInputPerM": 0.2,
+        "displayName": "Gemini 4 Argon",
+        "inputPerM": 4,
+        "outputPerM": 20,
+        "slug": "gemini-4-argon"
+      },
+      {
+        "cacheWritePerM": 5.0,
+        "cachedInputPerM": 0.2,
+        "displayName": "Gemini 4 Argon",
+        "effectiveFrom": "2027-01-12",
+        "inputPerM": 4,
+        "outputPerM": 20,
+        "slug": "gemini-4-argon"
+      },
+      {
+        "cachedInputPerM": 0.075,
+        "displayName": "Gemini 3.8 Flash",
+        "inputPerM": 0.75,
+        "outputPerM": 3.75,
+        "slug": "gemini-3.8-flash"
+      },
+      {
+        "cachedInputPerM": 0.15,
+        "displayName": "Gemini 3.8 Flash",
+        "effectiveFrom": "2027-01-01",
+        "inputPerM": 1.5,
+        "outputPerM": 7.5,
+        "slug": "gemini-3.8-flash"
+      },
+      {
+        "cachedInputPerM": 0.075,
+        "displayName": "Gemini 3.6 Flash",
+        "inputPerM": 0.75,
+        "outputPerM": 3.75,
+        "slug": "gemini-3.6-flash"
+      },
+      {
+        "cachedInputPerM": 0.15,
+        "displayName": "Gemini 3.6 Flash",
+        "effectiveFrom": "2027-01-01",
+        "inputPerM": 1.5,
+        "outputPerM": 7.5,
+        "slug": "gemini-3.6-flash"
+      },
+      {
+        "cachedInputPerM": 0.03,
+        "displayName": "Gemini 3.5 Flash-Lite",
+        "inputPerM": 0.3,
+        "outputPerM": 2.5,
+        "slug": "gemini-3.5-flash-lite"
+      },
+      {
+        "cachedInputPerM": 0.025,
+        "displayName": "Gemini 3.1 Flash-Lite",
+        "inputPerM": 0.25,
+        "outputPerM": 1.5,
+        "slug": "gemini-3.1-flash-lite"
+      },
+      {
+        "cachedInputPerM": 0.2,
+        "displayName": "Gemini 3.1 Pro Preview",
+        "inputPerM": 2,
+        "longContext": {
+          "cachedInputPerM": 0.4,
+          "inputPerM": 4,
+          "outputPerM": 18
+        },
+        "outputPerM": 12,
+        "slug": "gemini-3.1-pro-preview"
+      },
+      {
+        "cachedInputPerM": 0.05,
+        "displayName": "Gemini 3 Flash Preview",
+        "inputPerM": 0.5,
+        "outputPerM": 3,
+        "slug": "gemini-3-flash-preview"
+      },
+      {
+        "cachedInputPerM": 0.01,
+        "displayName": "Gemini 2.5 Flash-Lite",
+        "inputPerM": 0.1,
+        "outputPerM": 0.4,
+        "slug": "gemini-2.5-flash-lite"
+      }
+    ],
+    "updatedAt": "2026-12-16T00:00:00Z"
+  },
   "openai": {
     "rules": [
+      {
+        "cacheWritePerM": 10,
+        "cachedInputPerM": 0.4,
+        "displayName": "GPT-6.3 Astra",
+        "inputPerM": 8,
+        "longContext": {
+          "cacheWritePerM": 20,
+          "cachedInputPerM": 0.8,
+          "inputPerM": 16,
+          "outputPerM": 60
+        },
+        "outputPerM": 40,
+        "slug": "gpt-6.3-astra"
+      },
+      {
+        "cacheWritePerM": 10,
+        "cachedInputPerM": 0.4,
+        "displayName": "GPT-6.2 Astra",
+        "inputPerM": 8,
+        "longContext": {
+          "cacheWritePerM": 20,
+          "cachedInputPerM": 0.8,
+          "inputPerM": 16,
+          "outputPerM": 60
+        },
+        "outputPerM": 40,
+        "slug": "gpt-6.2-astra"
+      },
+      {
+        "cacheWritePerM": 12.5,
+        "cachedInputPerM": 1,
+        "displayName": "GPT-6 Astra",
+        "inputPerM": 10,
+        "longContext": {
+          "cacheWritePerM": 25,
+          "cachedInputPerM": 2,
+          "inputPerM": 20,
+          "outputPerM": 75
+        },
+        "outputPerM": 50,
+        "slug": "gpt-6-astra"
+      },
+      {
+        "cacheWritePerM": 2.5,
+        "cachedInputPerM": 0.1,
+        "displayName": "GPT-6.2 Sol",
+        "inputPerM": 2,
+        "longContext": {
+          "cacheWritePerM": 5,
+          "cachedInputPerM": 0.2,
+          "inputPerM": 4,
+          "outputPerM": 15
+        },
+        "outputPerM": 10,
+        "slug": "gpt-6.2-sol"
+      },
+      {
+        "cacheWritePerM": 2.5,
+        "cachedInputPerM": 0.1,
+        "displayName": "GPT-6.1 Sol",
+        "inputPerM": 2,
+        "longContext": {
+          "cacheWritePerM": 5,
+          "cachedInputPerM": 0.2,
+          "inputPerM": 4,
+          "outputPerM": 15
+        },
+        "outputPerM": 10,
+        "slug": "gpt-6.1-sol"
+      },
+      {
+        "cacheWritePerM": 2.5,
+        "cachedInputPerM": 0.2,
+        "displayName": "GPT-6 Sol",
+        "inputPerM": 2,
+        "longContext": {
+          "cacheWritePerM": 5,
+          "cachedInputPerM": 0.4,
+          "inputPerM": 4,
+          "outputPerM": 15
+        },
+        "outputPerM": 10,
+        "slug": "gpt-6-sol"
+      },
+      {
+        "cacheWritePerM": 1.25,
+        "cachedInputPerM": 0.05,
+        "displayName": "GPT-6.1 Terra",
+        "inputPerM": 1,
+        "longContext": {
+          "cacheWritePerM": 2.5,
+          "cachedInputPerM": 0.1,
+          "inputPerM": 2,
+          "outputPerM": 7.5
+        },
+        "outputPerM": 5,
+        "slug": "gpt-6.1-terra"
+      },
       {
         "cachedInputPerM": 0.5,
         "displayName": "GPT-5.5",
@@ -110,7 +363,7 @@
         "slug": "gpt-5.1-codex-mini"
       }
     ],
-    "updatedAt": "2026-11-26T00:00:00Z"
+    "updatedAt": "2026-12-16T00:00:00Z"
   },
   "rules": [
     {
