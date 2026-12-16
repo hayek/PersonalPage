@@ -1,11 +1,11 @@
-# Countdowns AI Plus — hosted files
+# Timeline — hosted files
 
 Served by GitHub Pages at `https://amirhayek.dev/AnyCountdown/`. Changes go live on push to `main`
 (~½–2 min), the same as `ClaudeUsage/`.
 
-The folder is named for the app's original App Store name, Any Countdown (it is now Countdowns AI
-Plus; the path stays so existing links and the app's hard-coded URLs keep working), not for its Xcode
-target, which is still `AnyTimers`. It holds three unrelated things:
+The folder is named for the app's original App Store name, Any Countdown (it was later Countdowns
+AI Plus and is now Timeline; the path stays so existing links and the app's hard-coded URLs keep
+working), not for its Xcode target, which is still `AnyTimers`. It holds three unrelated things:
 
 | Path | What it is |
 |---|---|
@@ -78,11 +78,11 @@ where to go when something needs regenerating.
 
 | File | Source | Recipe |
 |---|---|---|
-| `phone-home.webp` | `~/Desktop/AnyTimers Screenshots/iPhone-17-Pro-Max/light/01-home.png` | `cwebp -q 84 -resize 800 0` |
-| `phone-timeline.webp` | same folder, `02-timeline.png` | `cwebp -q 84 -resize 800 0` |
+| `phone-timeline.webp` | `~/Desktop/AnyTimers Screenshots/iPhone-17-Pro-Max/light/01-timeline.png` | `cwebp -q 84 -resize 800 0` |
+| `phone-create.webp` | same folder, `04-creation.png` | `cwebp -q 84 -resize 800 0` |
 | `phone-gallery.webp` | same folder, `03-browse.png` | `cwebp -q 84 -resize 800 0` |
-| `ipad-home.webp` | `iPad-Pro-13/light/01-home.png` | `cwebp -q 84 -resize 1300 0` |
-| `mac-home.webp` | `Mac/light/01-home.png` | `cwebp -q 84 -resize 1800 0` |
+| `ipad-timeline.webp` | `iPad-Pro-13/light/01-timeline.png` | `cwebp -q 84 -resize 1300 0` |
+| `mac-timeline.webp` | `Mac/light/01-timeline.png` | `cwebp -q 84 -resize 1800 0` |
 | `hero-wide.mp4` | app repo, `videos/any-countdown-reveal/renders/video.mp4` | audio stripped, `libx264 -crf 28`, faststart, untrimmed |
 | `hero-tablet.mp4` | `videos/any-countdown-reveal-ipad/renders/video.mp4` | same recipe |
 | `hero-portrait.mp4` | `videos/any-countdown-reveal-iphone/renders/video.mp4` | same recipe **plus `crop=886:1680:0:240`** — see above |
@@ -100,10 +100,9 @@ Two things to know about the screenshots:
   lives on a Desktop and is not version-controlled, so a re-capture that changes the app's
   layout will not show up here until someone re-runs the recipes above.
 
-The screenshot set also carries `04-creation`, `05-thinking`, `06-draft` and `07-preview`,
-which the page does not currently use. `06-draft` — the generated "Like this one?" Dune:
-Part Three widget — is the closest match to the "Describe it, AI makes it" section's copy if
-that section ever wants a screen that argues for it.
+Since 1.6 the app has no Home tab — every launch lands on the timeline — so the set starts
+`01-timeline`, `02-library` (the All grid), `03-browse`. It also carries `05-thinking`, `06-draft`
+and `07-preview`, which the page does not use.
 
 Every `<img>` carries `width`/`height` attributes matching the encoded pixel size. **Keep
 them in step** — a mismatch is not just a CLS problem here: the attributes are a
