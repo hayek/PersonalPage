@@ -29,6 +29,8 @@
 }
 
 :root {
+    /* See the color-scheme meta in index.html: never let a browser repaint this dark. */
+    color-scheme: only light;
     --bg: #f1efe6;
     --ink: #121212;
     --muted: #5d5a55;
@@ -239,7 +241,17 @@ h2.display { font-size: clamp(2.2rem, 5.28vw, 4.75rem); line-height: 0.94; lette
 
 /* ---------------------------------------------------------------- hero */
 
-.hero { padding-top: clamp(20px, 3.5vw, 48px); }
+/*
+  The wide and tablet reels open with their own band of cream (~16% of the frame) above the
+  content, so the hero has no padding and tucks 4vw up under the header, which is transparent
+  until the page scrolls. 4vw keeps the held end card ~30px clear of the bar at 1440. The
+  portrait cut is cropped in the file instead (see below), so it doesn't tuck.
+*/
+.hero { padding-top: 0; }
+
+@media (min-width: 641px) {
+    .hero { margin-top: -4vw; }
+}
 
 /*
   Above 861px the reel's own end card carries the App Store button, so this row would be
