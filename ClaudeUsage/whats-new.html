@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>What's New in Usage for Claude + ChatGPT 4.0</title>
-    <meta name="description" content="Version 4.0 of Usage for Claude + ChatGPT: ChatGPT and Codex limits tracked like Claude's, three view styles, several accounts in the Mac menu bar, a redesigned Settings window and the full app on iPad.">
+    <title>What's New in Usage for Claude, GPT &amp; Gemini 4.5</title>
+    <meta name="description" content="Version 4.5 of Usage for Claude, GPT &amp; Gemini: Gemini and Antigravity limits (beta) next to Claude and ChatGPT, one sign-in for all your devices, accounts that stay in sync and a Local API for every account.">
     <link rel="canonical" href="https://amirhayek.dev/ClaudeUsage/whats-new.html">
     <meta name="apple-itunes-app" content="app-id=6755173244">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Usage for Claude">
-    <meta property="og:title" content="What's New in Usage for Claude + ChatGPT 4.0">
-    <meta property="og:description" content="ChatGPT and Codex limits tracked like Claude's, three view styles, several accounts in the menu bar, a redesigned Settings window and the full app on iPad.">
+    <meta property="og:title" content="What's New in Usage for Claude, GPT &amp; Gemini 4.5">
+    <meta property="og:description" content="Gemini and Antigravity limits (beta) next to Claude and ChatGPT, one sign-in for all your devices, accounts that stay in sync and a Local API for every account.">
     <meta property="og:url" content="https://amirhayek.dev/ClaudeUsage/whats-new.html">
     <meta property="og:image" content="https://amirhayek.dev/ClaudeUsage/Assets/og-image.png">
     <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="landing.css?v=4.8.3">
+    <link rel="stylesheet" href="landing.css?v=4.9.0">
     <script src="/assets/analytics.js" defer></script>
 </head>
 <body class="page-whatsnew">
@@ -32,7 +32,7 @@
     <header class="site-header is-visible" id="siteHeader">
         <a class="brand" href="./">
             <img src="Assets/v4/icon-512.jpg" alt="">
-            <span>Usage for Claude + ChatGPT</span>
+            <span>Usage for Claude, GPT &amp; Gemini</span>
         </a>
         <nav class="site-nav" aria-label="Site">
             <a href="./#features">Features</a>
@@ -46,8 +46,45 @@
             <div class="wrap">
                 <div class="wn-hero">
                     <canvas class="wn-grid" id="wnGrid" width="760" height="440" role="img" aria-label="An activity grid of daily usage, most days quiet and a few heavy, in which the heavy days spell a large figure 4"></canvas>
-                    <h1 class="hl hl-l wn-title reveal">What’s new in version&nbsp;4</h1>
-                    <p class="lede reveal">Version 4 is the biggest update yet. It brings ChatGPT accounts, new ways to see every account at once, a redesigned Settings window and the full app on iPad.</p>
+                    <h1 class="hl hl-l wn-title reveal">What’s new in version&nbsp;4.5</h1>
+                    <p class="lede reveal">Version 4.5 adds Gemini and Antigravity accounts, both in beta. You now sign in once for all your devices, and your accounts stay in sync on every one of them.</p>
+                </div>
+
+                <!-- 4.5: Gemini and Antigravity -->
+                <div class="wn-scene">
+                    <div class="field field-google chatgpt gemini">
+                        <div class="copy reveal">
+                            <h3 class="hl hl-l">Now with Gemini and Antigravity</h3>
+                            <p class="lede">Add a Google account to see your Gemini 5-hour and weekly limits. Your Mac reads your Antigravity quota with Google’s own tool, and your iPhone, iPad and Apple Watch show it too. Both are in beta, under Add Account, then Google.</p>
+                        </div>
+                        <div class="stage" aria-hidden="true">
+                            <div class="c1"><span class="g-tag">Gemini <b>Beta</b></span><img src="Assets/v4/ios-gemini-card.png" alt="Card for a Gemini account with its current session at 35% and its weekly limit at 51%" width="1224" height="650"></div>
+                            <div class="c2"><span class="g-tag">Antigravity <b>Beta</b></span><img src="Assets/v4/ios-antigravity-card.png" alt="Card for an Antigravity account with the weekly and 5-hour quota of its Gemini models and of its Claude and GPT models" width="1224" height="1195"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4.5: the rest -->
+                <div class="wn-scene">
+                    <div class="wn-scene-head reveal">
+                        <h3 class="hl hl-m">Also in 4.5</h3>
+                    </div>
+                    <div class="minis wn-minis reveal">
+                        <div class="mini"><h3>Sign in once.</h3><p>Sign in on one device and the others pick up your accounts through your iCloud Keychain, Apple Watch included. For ChatGPT, the sign-in itself stays on the device you used.</p></div>
+                        <div class="mini"><h3>Accounts stay in sync.</h3><p>Accounts no longer disappear when you use the app on several devices, even after one was asleep or offline for days. Update every device to 4.5 to get it.</p></div>
+                        <div class="mini"><h3>A Local API for every account.</h3><p>Scripts and tools can read any account’s usage without switching to it, and ask the app for a refresh.</p></div>
+                        <div class="mini"><h3>Limits at 0%.</h3><p>Limits like Weekly Fable now stay on screen at 0% after they reset. One setting hides the ones you haven’t used yet.</p></div>
+                        <div class="mini"><h3>Provider icons.</h3><p>Each account shows a compact icon of its service in place of the wide text tag, and it can go in the account badges too.</p></div>
+                        <div class="mini"><h3>Better Insights.</h3><p>Weekly and session averages reflect your peaks over the last 30 days, Ultra accounts get a history chart, and the activity grid no longer shows empty days after an early reset.</p></div>
+                    </div>
+                </div>
+
+                <!-- 4.0 -->
+                <div class="wn-scene">
+                    <div class="wn-scene-head reveal">
+                        <h3 class="hl hl-m">Earlier, in version 4.0</h3>
+                        <p>Version 4.0 brought ChatGPT accounts, new ways to see every account at once, a redesigned Settings window and the full app on iPad.</p>
+                    </div>
                 </div>
 
                 <!-- view styles -->
@@ -124,8 +161,8 @@
                         </article>
                         <article class="tile tile-devices">
                             <div class="art">
-                                <img class="pad" src="Assets/v4/ipad-main.png" alt="Usage for Claude + ChatGPT on iPad">
-                                <img class="ph" src="Assets/v4/ios-main-screen.png" alt="Usage for Claude + ChatGPT on iPhone">
+                                <img class="pad" src="Assets/v4/ipad-main.png" alt="Usage for Claude, GPT &amp; Gemini on iPad">
+                                <img class="ph" src="Assets/v4/ios-main-screen.png" alt="Usage for Claude, GPT &amp; Gemini on iPhone">
                                 <div class="fade"></div>
                             </div>
                             <h3>On iPhone and iPad</h3>
@@ -142,8 +179,8 @@
             <div class="wrap">
                 <div class="field field-clay reveal">
                     <div>
-                        <h2 class="hl hl-l">Get version 4</h2>
-                        <p class="lede muted">Version 4 is a free update for everyone, on Mac, iPhone and iPad.</p>
+                        <h2 class="hl hl-l">Get version 4.5</h2>
+                        <p class="lede muted">Version 4.5 is a free update for everyone, on Mac, iPhone and iPad.</p>
                     </div>
                     <div class="ctas">
                         <a href="https://apps.apple.com/app/id6755173244?ct=site-whatsnew&amp;mt=12" class="btn btn-ink" target="_blank" rel="noopener noreferrer">
@@ -159,9 +196,9 @@
 
         <footer class="footer">
             <div class="wrap">
-                <p>By <a href="https://amirhayek.dev/" target="_blank" rel="noopener noreferrer">Amir Hayek</a>. Not affiliated with Anthropic or OpenAI.</p>
+                <p>By <a href="https://amirhayek.dev/" target="_blank" rel="noopener noreferrer">Amir Hayek</a>. Not affiliated with Anthropic, OpenAI or Google.</p>
                 <nav aria-label="Footer">
-                    <a href="./">Usage for Claude + ChatGPT</a>
+                    <a href="./">Usage for Claude, GPT &amp; Gemini</a>
                     <a href="privacy/">Privacy policy</a>
                     <a href="version-history.html">Version history</a>
                     <a href="blog/">Blog</a>
@@ -170,6 +207,6 @@
         </footer>
     </main>
 
-    <script src="site.js?v=4.8.3" defer></script>
+    <script src="site.js?v=4.9.0" defer></script>
 </body>
 </html>

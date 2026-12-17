@@ -4,12 +4,21 @@
    changelog, news, or pro-tip — then any extra topic tags. The new page must keep the
    /assets/analytics.js script tag, its first <h1> is what GA records as post_title,
    and `slug` must match the HTML filename. An entry can instead point at a page outside blog/
-   with `url` (relative to /ClaudeUsage/), like the 4.0 What's New page. Then run `node blog/bake.js` (from ClaudeUsage/): it
+   with `url` (relative to /ClaudeUsage/), like the What's New page. Then run `node blog/bake.js` (from ClaudeUsage/): it
    writes the cards into the pages as plain HTML too, so search engines see them without the script.
    Posts waiting for their week live in blog/_queue/ (Jekyll doesn't publish _ folders); a GitHub
    Action (.github/workflows/claudeusage-weekly-post.yml) runs blog/publish-next.js every Monday,
    which moves the next one here. */
 const BLOG_POSTS = [
+    {
+        // not a blog page: the entry links to the What's New page (url is relative to /ClaudeUsage/)
+        slug: 'whats-new',
+        url: 'whats-new.html',
+        title: "What's new in Usage for Claude, GPT & Gemini 4.5",
+        date: '2026-12-17',
+        tags: ['changelog'],
+        excerpt: 'Gemini and Antigravity accounts, both in beta, right beside Claude and ChatGPT. Sign in once for all your devices, accounts that stay in sync, and a Local API that reads every account.',
+    },
     {
         slug: 'claude-widgets',
         title: 'Claude widgets: how to make them, and what they cost your limit',
@@ -93,15 +102,6 @@ const BLOG_POSTS = [
         date: '2026-11-01',
         tags: ['news', 'limits', 'plans'],
         excerpt: 'Anthropic renamed Max 20x to Ultra and Max 5x to Max. Verified Ultra accounts lose the 5-hour session limit, but the weekly limit stays. Who gets it, how to check, and the catch.',
-    },
-    {
-        // not a blog page: the entry links to the What's New page (url is relative to /ClaudeUsage/)
-        slug: 'whats-new',
-        url: 'whats-new.html',
-        title: "What's new in Usage for Claude + ChatGPT 4.0",
-        date: '2026-10-29',
-        tags: ['changelog'],
-        excerpt: 'ChatGPT accounts tracked just like Claude, three ways to see all your accounts, several of them side by side in the menu bar, a redesigned Settings window and the full app on iPad.',
     },
     {
         slug: 'claude-usage-limits-reset',

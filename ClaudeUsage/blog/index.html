@@ -25,7 +25,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../landing.css?v=4.8.3">
+    <link rel="stylesheet" href="../landing.css?v=4.9.0">
     <link rel="stylesheet" href="blog.css?v=1">
     <script src="/assets/analytics.js" defer></script>
 </head>
@@ -55,6 +55,12 @@
 
         <section class="post-grid" id="postList">
                 <!-- baked from blog/posts.js by blog/bake.js -->
+        <a class="post-card" href="../whats-new.html">
+            <div class="tag-list"><span class="tag">#changelog</span></div>
+            <h3>What's new in Usage for Claude, GPT & Gemini 4.5</h3>
+            <p>Gemini and Antigravity accounts, both in beta, right beside Claude and ChatGPT. Sign in once for all your devices, accounts that stay in sync, and a Local API that reads every account.</p>
+            <time datetime="2026-12-17">December 17, 2026</time>
+        </a>
         <a class="post-card" href="claude-widgets.html">
             <div class="tag-list"><span class="tag">#news</span><span class="tag">#limits</span><span class="tag">#widgets</span></div>
             <h3>Claude widgets: how to make them, and what they cost your limit</h3>
@@ -127,12 +133,6 @@
             <p>Anthropic renamed Max 20x to Ultra and Max 5x to Max. Verified Ultra accounts lose the 5-hour session limit, but the weekly limit stays. Who gets it, how to check, and the catch.</p>
             <time datetime="2026-11-01">November 1, 2026</time>
         </a>
-        <a class="post-card" href="../whats-new.html">
-            <div class="tag-list"><span class="tag">#changelog</span></div>
-            <h3>What's new in Usage for Claude + ChatGPT 4.0</h3>
-            <p>ChatGPT accounts tracked just like Claude, three ways to see all your accounts, several of them side by side in the menu bar, a redesigned Settings window and the full app on iPad.</p>
-            <time datetime="2026-10-29">October 29, 2026</time>
-        </a>
         <a class="post-card" href="claude-usage-limits-reset.html">
             <div class="tag-list"><span class="tag">#pro-tip</span><span class="tag">#limits</span></div>
             <h3>When do Claude's usage limits reset?</h3>
@@ -181,7 +181,7 @@
         </footer>
     </main>
 
-    <script src="posts.js?v=4.8"></script>
+    <script src="posts.js?v=4.9"></script>
     <script>
     /* ?tag=pro-tip filters the list; chips link rather than toggle so a filtered view is shareable */
     (function renderBlog() {

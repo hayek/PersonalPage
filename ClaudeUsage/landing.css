@@ -192,6 +192,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .field-clay  { background: var(--clay); color: var(--clay-ink); }
 .field-night { background: var(--night-2); color: var(--bone); box-shadow: inset 0 0 0 1px var(--line); }
 .field-mint  { background: var(--mint); color: var(--mint-ink); }
+.field-google { background: linear-gradient(155deg, #2f6df0 0%, #4f5be6 48%, #7a49d8 100%); color: #fff; }
 
 .hero-field {
     display: grid;
@@ -334,6 +335,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 /* positions are % of the panel, so the composition holds at any width */
 .p-pop { right: 22%; top: 5.6%; width: 41%; }
+.p-pop-5 { right: 22.75%; width: 39.5%; }   /* the five-account stack is taller: at this width the panel ends between its last card and the footer row */
 .p-describe { left: 7%; top: 17%; width: 62%; border-radius: 1.4em; transform: rotate(-1.2deg); }
 .p-alerts-win { left: 4%; top: 29%; width: 92%; border-radius: 1.6em; } /* the real Alerts settings window: tabs and rules, shown whole */ /* a close-up: the list runs off the right edge */
 .p-notif { right: 4%; top: 8%; width: 56%; z-index: 2; }
@@ -539,6 +541,16 @@ html.ios-view .facts li:nth-child(2) { order: -1; }
 .chatgpt .stage .c2 { position: absolute; right: 0; bottom: 0; width: 56%; border-radius: 16px; overflow: hidden; box-shadow: 0 34px 44px rgba(4,40,28,0.5); }
 .chatgpt .stage .c1 img, .chatgpt .stage .c2 img { width: 100%; }
 .chatgpt .stage::before { content: ""; display: block; padding-top: 78%; }
+
+/* Gemini and Antigravity scene (4.5): the ChatGPT scene on the store screenshots' blue-violet field, each card under its name */
+.gemini .copy .lede { color: rgba(255,255,255,0.86); }
+.gemini .stage::before { padding-top: 104%; }
+.gemini .stage .c1, .gemini .stage .c2 { filter: none; box-shadow: none; border-radius: 0; overflow: visible; }
+.gemini .stage .c1 img, .gemini .stage .c2 img { display: block; filter: drop-shadow(0 30px 40px rgba(14,18,74,0.55)); }
+.gemini .stage .c2 { transform: rotate(1.5deg); }
+.g-tag { display: flex; align-items: center; gap: 8px; margin: 0 0 8px 10px; font-size: 13px; font-weight: 800; font-stretch: 125%; letter-spacing: 0.1em; text-transform: uppercase; color: #fff; }
+.g-tag b { font-size: 10px; font-weight: 800; letter-spacing: 0.08em; padding: 3px 6px; border-radius: 5px; background: #12164a; color: #9fe3c6; }
+.wn-minis { margin-top: 36px; }
 
 /* bento */
 .bento {
