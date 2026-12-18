@@ -3,6 +3,25 @@
   "alerts": [
     {
       "enabled": true,
+      "startDate": null,
+      "endDate": "2026-12-28",
+      "startHour": null,
+      "endHour": null,
+      "days": null,
+      "timezone": null,
+      "icon": "pause.circle",
+      "badgeIcon": "pause.circle",
+      "severity": "low",
+      "text": "Gemini accounts aren't ready yet. They're paused while we fix them.",
+      "dashboardText": "Gemini accounts (beta) aren't ready yet: they stop updating right after you sign in. We paused them until an update fixes it. Nothing was deleted, and Antigravity, Claude and ChatGPT are not affected.",
+      "url": null,
+      "audience": "all-v2",
+      "minAppVersion": "4.5",
+      "maxAppVersion": "4.5.0",
+      "type": "news"
+    },
+    {
+      "enabled": true,
       "startDate": "2026-12-14",
       "endDate": "2026-12-16",
       "startHour": null,
@@ -391,7 +410,7 @@
     "enabled": true
   },
   "gemini": {
-    "enabled": true
+    "enabled": false
   },
   "rosterLedgers": "safe"
 }
