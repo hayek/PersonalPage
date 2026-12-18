@@ -19,7 +19,7 @@
       "audience": "pre-v4"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "startDate": null,
       "endDate": "2026-12-28",
       "startHour": null,
