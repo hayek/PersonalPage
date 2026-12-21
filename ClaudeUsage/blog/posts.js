@@ -11,6 +11,20 @@
    which moves the next one here. */
 const BLOG_POSTS = [
     {
+        slug: 'claude-opus-5-6-sonnet-5-6',
+        title: "Claude Opus 5.6 and Sonnet 5.6: what's new, and what they cost your limit",
+        date: '2026-12-21',
+        tags: ['news', 'models', 'limits'],
+        excerpt: 'Anthropic released Opus 5.6 and Sonnet 5.6 on December 21 on every paid plan, with Sonnet 5.6 as the new Free default. Sonnet 5.6 costs about 10% more in Claude Code, Opus 5.6 about the same as 5.5.',
+    },
+    {
+        slug: 'claude-holiday-usage-promotion',
+        title: 'Claude holiday usage promotion: 2x usage until January 3',
+        date: '2026-12-21',
+        tags: ['news', 'limits', 'offers'],
+        excerpt: 'Until January 3, Claude usage counts half toward your 5-hour and weekly limits on Pro, Max, Ultra and Team. Who gets it, what it leaves out, and the free reset that expires December 24.',
+    },
+    {
         // not a blog page: the entry links to the What's New page (url is relative to /ClaudeUsage/)
         slug: 'whats-new',
         url: 'whats-new.html',
