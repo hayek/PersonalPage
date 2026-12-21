@@ -427,7 +427,8 @@
     "enabled": true
   },
   "gemini": {
-    "enabled": false
+    "enabled": false,
+    "enabledFromBuild": 109
   },
   "rosterLedgers": "safe"
 }
