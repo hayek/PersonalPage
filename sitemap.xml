@@ -11,7 +11,7 @@
     </url>
     <url>
         <loc>https://amirhayek.dev/ClaudeUsage/</loc>
-        <lastmod>2026-12-17</lastmod>
+        <lastmod>2026-12-21</lastmod>
     </url>
     <url>
         <loc>https://amirhayek.dev/ClaudeUsage/ar/</loc>
@@ -83,7 +83,15 @@
     </url>
     <url>
         <loc>https://amirhayek.dev/ClaudeUsage/blog/</loc>
-        <lastmod>2026-12-10</lastmod>
+        <lastmod>2026-12-21</lastmod>
+    </url>
+    <url>
+        <loc>https://amirhayek.dev/ClaudeUsage/blog/claude-opus-5-6-sonnet-5-6.html</loc>
+        <lastmod>2026-12-21</lastmod>
+    </url>
+    <url>
+        <loc>https://amirhayek.dev/ClaudeUsage/blog/claude-holiday-usage-promotion.html</loc>
+        <lastmod>2026-12-21</lastmod>
     </url>
     <url>
         <loc>https://amirhayek.dev/ClaudeUsage/blog/claude-widgets.html</loc>
