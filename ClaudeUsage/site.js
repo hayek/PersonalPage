@@ -3,12 +3,6 @@
     (function () {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    /* ---------- Latest blog posts (newest three) ---------- */
-    const latest = document.getElementById('latestPosts');
-    // translated pages live one folder down (<html data-root="../">, i18n/build.py)
-    const root = document.documentElement.dataset.root || '';
-    if (latest && typeof BLOG_POSTS !== 'undefined') latest.innerHTML = BLOG_POSTS.slice(0, 3).map((p) => renderPostCard(p, root + 'blog/')).join('');
-
     /* ---------- iOS visitors: lead with the iOS listing ----------
        The Mac CTAs carry ?mt=12, which forces the Mac App Store and is a dead end
        from a phone. Both apps share one App Store ID (universal purchase), so

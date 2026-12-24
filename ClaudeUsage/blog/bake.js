@@ -9,7 +9,7 @@ eval(fs.readFileSync(path.join(__dirname, 'posts.js'), 'utf8').replace(/^const /
 
 const targets = [
     // file, element id, posts, base path to blog/
-    ['index.html', 'latestPosts', BLOG_POSTS.slice(0, 3), 'blog/'],
+    // (the landing page has no cards since the rename to Usage: their headlines name products)
     ['blog/index.html', 'postList', BLOG_POSTS, ''],
 ];
 for (const [file, id, posts, base] of targets) {

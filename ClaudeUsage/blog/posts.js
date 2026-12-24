@@ -1,4 +1,4 @@
-/* Blog post index — shared by the homepage "From the blog" section and blog/index.html.
+/* Blog post index — used by blog/index.html (the landing page shows no cards since the rename to Usage).
    To publish a post: add its HTML page to blog/ (copy an existing one) and add an
    entry at the TOP of this list (newest first). Use a category tag first —
    changelog, news, or pro-tip — then any extra topic tags. The new page must keep the
@@ -28,10 +28,10 @@ const BLOG_POSTS = [
         // not a blog page: the entry links to the What's New page (url is relative to /ClaudeUsage/)
         slug: 'whats-new',
         url: 'whats-new.html',
-        title: "What's new in Usage for Claude, GPT & Gemini 4.5",
+        title: "What's new in Usage 4.5",
         date: '2026-12-17',
         tags: ['changelog'],
-        excerpt: 'Gemini and Antigravity accounts, both in beta, right beside Claude and ChatGPT. Sign in once for all your devices, accounts that stay in sync, and a Local API that reads every account.',
+        excerpt: 'Two more kinds of accounts, both in beta, right beside the ones you have. Sign in once for all your devices, accounts that stay in sync, and a Local API that reads every account.',
     },
     {
         slug: 'claude-widgets',
@@ -147,7 +147,7 @@ const BLOG_POSTS = [
     },
     {
         slug: 'usage-for-claude-3-1',
-        title: 'Usage for Claude 3.1: multiple accounts, made solid',
+        title: 'Usage 3.1: multiple accounts, made solid',
         date: '2026-08-13',
         tags: ['changelog'],
         excerpt: 'Accounts that never blend together, sign-in that pairs correctly, named accounts, synced notification rules, and a weekly line on the chart.',
