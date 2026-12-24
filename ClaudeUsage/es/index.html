@@ -105,7 +105,7 @@
         } catch (e) {}
     })();
     </script>
-    <link rel="stylesheet" href="../landing.css?v=4.10.0">
+    <link rel="stylesheet" href="../landing.css?v=4.11.0">
     <script src="/assets/analytics.js" defer></script>
 </head>
 <body>
@@ -116,8 +116,7 @@
         <span class="desk-hl"></span>
         <span class="bar-clock" aria-hidden="true"></span>
         <div class="desk-pop">
-            <img class="desk-pop-chatgpt" src="../Assets/v4/mac-popover-stack-codex.webp" alt="" width="326" height="449">
-            <img class="desk-pop-claude" src="../Assets/v4/mac-popover-stack.webp" alt="" width="326" height="533">
+            <img src="../Assets/v4/mac-popover.webp" alt="" width="326" height="300">
         </div>
         <div class="desk-ripple"></div>
         <svg class="desk-cursor" viewBox="0 0 28 40"><path d="M3 2 L3 30 L10 23.5 L14.6 34.5 L19.4 32.4 L14.9 21.6 L24.5 21.6 Z" fill="#111" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/></svg>
@@ -165,9 +164,10 @@
                     <img class="stage-bar only-mac" src="../Assets/v4/mac-menubar-clay-live.webp" alt="" aria-hidden="true">
                     <span class="stage-hl only-mac" aria-hidden="true"></span>
                     <span class="bar-clock only-mac" aria-hidden="true"></span>
-                    <img class="stage-pop only-mac" src="../Assets/v4/mac-popover-stack.webp" alt="El popover de la barra de menús: la cuenta «Personal» al 46 % de su sesión y al 31 % de su semana, con dos cuentas «Trabajo» debajo" width="326" height="533">
+                    <img class="stage-pop only-mac" src="../Assets/v4/mac-popover.webp" alt="El popover de la barra de menús: la cuenta «Personal» al 46 % de su sesión y al 31 % de su semana" width="326" height="300">
                     <div class="hero-phone only-ios" aria-hidden="true">
-                        <div class="device"><div class="screen"><img src="../Assets/v4/ios-main-screen.webp" alt="Usage en el iPhone con los límites de uso de sesión y semanal y sus horas de reinicio"><div class="island"></div></div></div>
+                        <img class="hero-card" src="../Assets/v4/ios-hero-card.webp" alt="Usage en el iPhone con los límites de uso de sesión y semanal y sus horas de reinicio" width="1224" height="650">
+                        <img class="hero-card" src="../Assets/v4/ios-session-chart.webp" alt="Gráfico de la sesión y la semana actuales en el iPhone" width="1224" height="896">
                         <img class="hero-widget" src="../Assets/v4/ios-widget-small.webp" alt="Widget pequeño de la pantalla de inicio del iPhone con el uso de sesión y semanal">
                     </div>
                 </div>
@@ -190,16 +190,11 @@
 
         <!-- ====== FEATURES: what the app does, shown rather than told ====== -->
         <section class="feats" id="features">
-            <article class="feat feat-1 reveal">
+            <article class="feat feat-1 reveal"><!-- no iPhone panel: there is no name-free capture with several accounts yet -->
                 <div class="panel only-mac panel-night" aria-hidden="true">
                     <img class="panel-bar" src="../Assets/v4/mac-menubar-accounts-live.webp" alt="">
                     <span class="bar-clock" aria-hidden="true"></span>
-                    <div class="panel-art"><img loading="lazy" decoding="async" class="p-card p-pop" src="../Assets/v4/mac-popover-chart.webp" alt="Popover de la barra de menús del Mac con varias cuentas y sus límites de uso"></div>
-                </div>
-                <div class="panel panel-night panel-ios only-ios" aria-hidden="true">
-                    <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card i-stack" src="../Assets/v4/ios-stack.webp" alt="Pila de cuentas en el iPhone con varias cuentas y sus límites de uso">
-                    </div>
+                    <div class="panel-art"><img loading="lazy" decoding="async" class="p-card p-segments" src="../Assets/v4/mac-menubar-segments.webp" alt="Tres cuentas una al lado de la otra en la barra de menús del Mac, cada una con su uso de sesión y semanal"></div>
                 </div>
                 <div class="feat-copy"><h3 class="hl">Todas tus <br>cuentas</h3><p>Añade tus cuentas personales y de trabajo, de más de un servicio de IA, y todas quedan apiladas en un solo lugar. Cada una conserva su propio uso, historial y plan, y todas se actualizan en segundo plano, así que la que abres ya está al día.</p></div>
             </article>
@@ -208,14 +203,12 @@
                     <img loading="lazy" decoding="async" class="panel-bar" src="../Assets/v4/mac-menubar-mint-live.webp" alt="">
                     <span class="bar-clock" aria-hidden="true"></span>
                     <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card p-alerts-win" src="../Assets/v4/mac-alerts-window.webp" alt="Reglas de notificación en la ventana de Ajustes del Mac, con reglas para umbrales de uso y reinicios de límites">
-                        <img loading="lazy" decoding="async" class="p-card p-notif" src="../Assets/v4/mac-notification.webp" alt="Notificación en el Mac: sesión de 5 horas al 80 %, con la hora de reinicio">
+                        <img loading="lazy" decoding="async" class="p-card p-alerts-win" src="../Assets/v4/mac-alerts-rules.webp" alt="Reglas de notificación en la ventana de Ajustes del Mac, con reglas para umbrales de uso y reinicios de límites">
                     </div>
                 </div>
                 <div class="panel panel-mint panel-ios only-ios" aria-hidden="true">
                     <div class="panel-art">
-                        <div class="p-card i-alert-phone"><div class="device"><div class="screen"><img loading="lazy" decoding="async" src="../Assets/v4/ios-alerts-screen.webp" alt="Reglas de notificación en el iPhone"><div class="island"></div></div></div></div>
-                        <img loading="lazy" decoding="async" class="p-card i-notif" src="../Assets/v4/ios-notification.webp" alt="Notificación en el iPhone: límite de sesión al 80 %, con la hora de reinicio">
+                        <div class="p-card i-alert-phone"><div class="device"><div class="screen"><img loading="lazy" decoding="async" src="../Assets/v4/ios-alerts-editor.webp" alt="Reglas de notificación en el iPhone"><div class="island"></div></div></div></div>
                     </div>
                 </div>
                 <div class="feat-copy"><h3 class="hl">Alertas a <br>tu medida</h3><p>Describe con tus palabras la alerta que quieres, como «avísame al 80 %», y la app la convierte en una regla. Recibe un aviso antes de que se agote un límite, cuando vayas camino de alcanzarlo o en cuanto se reinicie.</p></div>
@@ -252,7 +245,7 @@
                             <div class="ls-widgets">
                                 <div class="ls-circ"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" class="tr"/><circle cx="18" cy="18" r="15.5" class="v" stroke-dasharray="44.8 97.4"/></svg><b>46%</b><span>sesión</span></div>
                                 <div class="ls-circ"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" class="tr"/><circle cx="18" cy="18" r="15.5" class="v" stroke-dasharray="30.2 97.4"/></svg><b>31%</b><span>semanal</span></div>
-                                <div class="ls-rect"><b>Personal · Max 5x</b><div class="ls-row"><span>Sesión</span><span>46%</span></div><i style="--p: 46%"></i><div class="ls-row"><span>Semanal</span><span>31%</span></div><i style="--p: 31%"></i></div>
+                                <div class="ls-rect"><b>Personal · Pro</b><div class="ls-row"><span>Sesión</span><span>46%</span></div><i style="--p: 46%"></i><div class="ls-row"><span>Semanal</span><span>31%</span></div><i style="--p: 31%"></i></div>
                             </div>
                             <div class="ls-btn ls-btn-l"><svg viewBox="0 0 24 24"><path d="M8 2h8v4l-2 3v13h-4V9L8 6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
                             <div class="ls-btn ls-btn-r"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div>
@@ -268,8 +261,9 @@
             <article class="feat feat-5 reveal">
                 <div class="panel only-mac panel-clay panel-devices" aria-hidden="true">
                     <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card p-ipad" src="../Assets/v4/ipad-main.webp" alt="Usage en el iPad con la pila de cuentas y gráficos de uso">
-                        <div class="p-card p-phone"><div class="device"><div class="screen"><img loading="lazy" decoding="async" src="../Assets/v4/ios-main-screen.webp" alt="Usage en el iPhone con los límites de uso de sesión y semanal y sus horas de reinicio"><div class="island"></div></div></div></div>
+                        <img loading="lazy" decoding="async" class="p-card d-chart" src="../Assets/v4/ios-session-chart.webp" alt="Gráfico de la sesión y la semana actuales en el iPhone">
+                        <img loading="lazy" decoding="async" class="p-card d-card" src="../Assets/v4/ios-hero-card.webp" alt="Usage en el iPhone con los límites de uso de sesión y semanal y sus horas de reinicio">
+                        <img loading="lazy" decoding="async" class="p-card d-widget" src="../Assets/v4/ios-widget-small.webp" alt="Widget pequeño de la pantalla de inicio del iPhone con anillos de uso">
                         <img loading="lazy" decoding="async" class="p-card p-watch" src="../Assets/appleWatchV2.webp" alt="Complicaciones del Apple Watch con el uso de sesión y semanal">
                     </div>
                 </div>
@@ -278,9 +272,10 @@
                     <span class="stage-hl"></span>
                     <span class="bar-clock" aria-hidden="true"></span>
                     <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card i-ipad" src="../Assets/v4/ipad-main.webp" alt="Usage en el iPad con la pila de cuentas y gráficos de uso">
+                        <img loading="lazy" decoding="async" class="p-card i-d-chart" src="../Assets/v4/ios-session-chart.webp" alt="Gráfico de la sesión y la semana actuales en el iPhone">
+                        <img loading="lazy" decoding="async" class="p-card i-d-card" src="../Assets/v4/ios-hero-card.webp" alt="Usage en el iPhone con los límites de uso de sesión y semanal y sus horas de reinicio">
                         <img loading="lazy" decoding="async" class="p-card i-watch" src="../Assets/appleWatchV2.webp" alt="Complicaciones del Apple Watch con el uso de sesión y semanal">
-                        <img loading="lazy" decoding="async" class="p-card i-mac" src="../Assets/v4/mac-popover-stack.webp" alt="Popover de la barra de menús del Mac con varias cuentas y sus límites de uso">
+                        <img loading="lazy" decoding="async" class="p-card i-mac" src="../Assets/v4/mac-popover.webp" alt="El popover de la barra de menús: la cuenta «Personal» al 46 % de su sesión y al 31 % de su semana">
                     </div>
                 </div>
                 <div class="feat-copy"><h3 class="hl"><span class="only-mac">iPhone, iPad <br>y Apple Watch</span><span class="only-ios">iPad, Apple Watch <br>y Mac</span></h3><p><span class="only-mac">Inicia sesión en tu iPhone o iPad, sin necesidad de un Mac. Tendrás las mismas cuentas, gráficos y alertas, además de widgets para la pantalla de inicio y la pantalla de bloqueo y complicaciones en tu reloj, todo sincronizado con iCloud.</span><span class="only-ios">El iPad tiene la app completa en su gran pantalla, tu reloj muestra tus límites en cualquier esfera y la app para Mac los lleva a la barra de menús. Todo se sincroniza a través de tu propio iCloud.</span></p></div>
@@ -618,8 +613,8 @@
         </footer>
     </main>
 
-    <script src="../site.js?v=4.10.0" defer></script>
+    <script src="../site.js?v=4.11.0" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-    <script src="../build.js?v=4.9.0" defer></script>
+    <script src="../build.js?v=4.11.0" defer></script>
 </body>
 </html>

@@ -105,7 +105,7 @@
         } catch (e) {}
     })();
     </script>
-    <link rel="stylesheet" href="../landing.css?v=4.10.0">
+    <link rel="stylesheet" href="../landing.css?v=4.11.0">
     <script src="/assets/analytics.js" defer></script>
 </head>
 <body>
@@ -116,8 +116,7 @@
         <span class="desk-hl"></span>
         <span class="bar-clock" aria-hidden="true"></span>
         <div class="desk-pop">
-            <img class="desk-pop-chatgpt" src="../Assets/v4/mac-popover-stack-codex.webp" alt="" width="326" height="449">
-            <img class="desk-pop-claude" src="../Assets/v4/mac-popover-stack.webp" alt="" width="326" height="533">
+            <img src="../Assets/v4/mac-popover.webp" alt="" width="326" height="300">
         </div>
         <div class="desk-ripple"></div>
         <svg class="desk-cursor" viewBox="0 0 28 40"><path d="M3 2 L3 30 L10 23.5 L14.6 34.5 L19.4 32.4 L14.9 21.6 L24.5 21.6 Z" fill="#111" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/></svg>
@@ -165,9 +164,10 @@
                     <img class="stage-bar only-mac" src="../Assets/v4/mac-menubar-clay-live.webp" alt="" aria-hidden="true">
                     <span class="stage-hl only-mac" aria-hidden="true"></span>
                     <span class="bar-clock only-mac" aria-hidden="true"></span>
-                    <img class="stage-pop only-mac" src="../Assets/v4/mac-popover-stack.webp" alt="菜单栏弹出窗口：“个人”账户的会话已用 46%、本周已用 31%，下方是两个“工作”账户" width="326" height="533">
+                    <img class="stage-pop only-mac" src="../Assets/v4/mac-popover.webp" alt="菜单栏弹出窗口：“个人”账户的会话已用 46%、本周已用 31%" width="326" height="300">
                     <div class="hero-phone only-ios" aria-hidden="true">
-                        <div class="device"><div class="screen"><img src="../Assets/v4/ios-main-screen.webp" alt="iPhone 上的 Usage，显示会话和每周用量限额及重置时间"><div class="island"></div></div></div>
+                        <img class="hero-card" src="../Assets/v4/ios-hero-card.webp" alt="iPhone 上的 Usage，显示会话和每周用量限额及重置时间" width="1224" height="650">
+                        <img class="hero-card" src="../Assets/v4/ios-session-chart.webp" alt="iPhone 上当前会话和本周的图表" width="1224" height="896">
                         <img class="hero-widget" src="../Assets/v4/ios-widget-small.webp" alt="iPhone 主屏幕小尺寸小组件，显示会话和每周用量">
                     </div>
                 </div>
@@ -190,16 +190,11 @@
 
         <!-- ====== FEATURES: what the app does, shown rather than told ====== -->
         <section class="feats" id="features">
-            <article class="feat feat-1 reveal">
+            <article class="feat feat-1 reveal"><!-- no iPhone panel: there is no name-free capture with several accounts yet -->
                 <div class="panel only-mac panel-night" aria-hidden="true">
                     <img class="panel-bar" src="../Assets/v4/mac-menubar-accounts-live.webp" alt="">
                     <span class="bar-clock" aria-hidden="true"></span>
-                    <div class="panel-art"><img loading="lazy" decoding="async" class="p-card p-pop" src="../Assets/v4/mac-popover-chart.webp" alt="Mac 菜单栏弹出窗口，显示多个账户及其用量限额"></div>
-                </div>
-                <div class="panel panel-night panel-ios only-ios" aria-hidden="true">
-                    <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card i-stack" src="../Assets/v4/ios-stack.webp" alt="iPhone 上的账户卡片堆，列出多个账户及其用量限额">
-                    </div>
+                    <div class="panel-art"><img loading="lazy" decoding="async" class="p-card p-segments" src="../Assets/v4/mac-menubar-segments.webp" alt="Mac 菜单栏中并排显示三个账户，各自显示会话和每周用量"></div>
                 </div>
                 <div class="feat-copy"><h3 class="hl">多账户<br>同时支持</h3><p>添加来自多个 AI 服务的个人账户和工作账户，全部集中在一处。每个账户各自保留用量、历史和套餐信息，并全部在后台刷新，打开哪个都已是最新数据。</p></div>
             </article>
@@ -208,14 +203,12 @@
                     <img loading="lazy" decoding="async" class="panel-bar" src="../Assets/v4/mac-menubar-mint-live.webp" alt="">
                     <span class="bar-clock" aria-hidden="true"></span>
                     <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card p-alerts-win" src="../Assets/v4/mac-alerts-window.webp" alt="Mac 设置窗口中的提醒规则，包括用量阈值和限额重置规则">
-                        <img loading="lazy" decoding="async" class="p-card p-notif" src="../Assets/v4/mac-notification.webp" alt="Mac 通知：5 小时会话已用 80%，并显示重置时间">
+                        <img loading="lazy" decoding="async" class="p-card p-alerts-win" src="../Assets/v4/mac-alerts-rules.webp" alt="Mac 设置窗口中的提醒规则，包括用量阈值和限额重置规则">
                     </div>
                 </div>
                 <div class="panel panel-mint panel-ios only-ios" aria-hidden="true">
                     <div class="panel-art">
-                        <div class="p-card i-alert-phone"><div class="device"><div class="screen"><img loading="lazy" decoding="async" src="../Assets/v4/ios-alerts-screen.webp" alt="iPhone 上的提醒规则"><div class="island"></div></div></div></div>
-                        <img loading="lazy" decoding="async" class="p-card i-notif" src="../Assets/v4/ios-notification.webp" alt="iPhone 通知：会话限额已用 80%，并显示重置时间">
+                        <div class="p-card i-alert-phone"><div class="device"><div class="screen"><img loading="lazy" decoding="async" src="../Assets/v4/ios-alerts-editor.webp" alt="iPhone 上的提醒规则"><div class="island"></div></div></div></div>
                     </div>
                 </div>
                 <div class="feat-copy"><h3 class="hl">提醒<br>随心定制</h3><p>用一句大白话描述你想要的提醒，比如“用到 80% 时提醒我”，App 就会把它变成规则。额度用完之前、按当前速度即将触顶时，或者限额重置的那一刻，都能收到通知。</p></div>
@@ -252,7 +245,7 @@
                             <div class="ls-widgets">
                                 <div class="ls-circ"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" class="tr"/><circle cx="18" cy="18" r="15.5" class="v" stroke-dasharray="44.8 97.4"/></svg><b>46%</b><span>会话</span></div>
                                 <div class="ls-circ"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" class="tr"/><circle cx="18" cy="18" r="15.5" class="v" stroke-dasharray="30.2 97.4"/></svg><b>31%</b><span>每周</span></div>
-                                <div class="ls-rect"><b>个人 · Max 5x</b><div class="ls-row"><span>会话</span><span>46%</span></div><i style="--p: 46%"></i><div class="ls-row"><span>每周</span><span>31%</span></div><i style="--p: 31%"></i></div>
+                                <div class="ls-rect"><b>个人 · Pro</b><div class="ls-row"><span>会话</span><span>46%</span></div><i style="--p: 46%"></i><div class="ls-row"><span>每周</span><span>31%</span></div><i style="--p: 31%"></i></div>
                             </div>
                             <div class="ls-btn ls-btn-l"><svg viewBox="0 0 24 24"><path d="M8 2h8v4l-2 3v13h-4V9L8 6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
                             <div class="ls-btn ls-btn-r"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div>
@@ -268,8 +261,9 @@
             <article class="feat feat-5 reveal">
                 <div class="panel only-mac panel-clay panel-devices" aria-hidden="true">
                     <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card p-ipad" src="../Assets/v4/ipad-main.webp" alt="iPad 上的 Usage，显示账户卡片堆和用量图表">
-                        <div class="p-card p-phone"><div class="device"><div class="screen"><img loading="lazy" decoding="async" src="../Assets/v4/ios-main-screen.webp" alt="iPhone 上的 Usage，显示会话和每周用量限额及重置时间"><div class="island"></div></div></div></div>
+                        <img loading="lazy" decoding="async" class="p-card d-chart" src="../Assets/v4/ios-session-chart.webp" alt="iPhone 上当前会话和本周的图表">
+                        <img loading="lazy" decoding="async" class="p-card d-card" src="../Assets/v4/ios-hero-card.webp" alt="iPhone 上的 Usage，显示会话和每周用量限额及重置时间">
+                        <img loading="lazy" decoding="async" class="p-card d-widget" src="../Assets/v4/ios-widget-small.webp" alt="iPhone 主屏幕小尺寸小组件，以圆环显示用量">
                         <img loading="lazy" decoding="async" class="p-card p-watch" src="../Assets/appleWatchV2.webp" alt="Apple Watch 复杂功能，显示会话和每周用量">
                     </div>
                 </div>
@@ -278,9 +272,10 @@
                     <span class="stage-hl"></span>
                     <span class="bar-clock" aria-hidden="true"></span>
                     <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card i-ipad" src="../Assets/v4/ipad-main.webp" alt="iPad 上的 Usage，显示账户卡片堆和用量图表">
+                        <img loading="lazy" decoding="async" class="p-card i-d-chart" src="../Assets/v4/ios-session-chart.webp" alt="iPhone 上当前会话和本周的图表">
+                        <img loading="lazy" decoding="async" class="p-card i-d-card" src="../Assets/v4/ios-hero-card.webp" alt="iPhone 上的 Usage，显示会话和每周用量限额及重置时间">
                         <img loading="lazy" decoding="async" class="p-card i-watch" src="../Assets/appleWatchV2.webp" alt="Apple Watch 复杂功能，显示会话和每周用量">
-                        <img loading="lazy" decoding="async" class="p-card i-mac" src="../Assets/v4/mac-popover-stack.webp" alt="Mac 菜单栏弹出窗口，显示多个账户及其用量限额">
+                        <img loading="lazy" decoding="async" class="p-card i-mac" src="../Assets/v4/mac-popover.webp" alt="菜单栏弹出窗口：“个人”账户的会话已用 46%、本周已用 31%">
                     </div>
                 </div>
                 <div class="feat-copy"><h3 class="hl"><span class="only-mac">iPhone、iPad<br>和 Apple Watch</span><span class="only-ios">iPad、Apple Watch<br>和 Mac</span></h3><p><span class="only-mac">直接在 iPhone 或 iPad 上登录，无需 Mac。同样的账户、图表和提醒一个不少，还有主屏幕和锁定屏幕小组件，以及手表上的复杂功能，全部通过 iCloud 同步。</span><span class="only-ios">iPad 在大屏幕上提供完整 App，手表在任意表盘上显示你的限额，Mac App 则把它们放进菜单栏。一切都通过你自己的 iCloud 同步。</span></p></div>
@@ -618,8 +613,8 @@
         </footer>
     </main>
 
-    <script src="../site.js?v=4.10.0" defer></script>
+    <script src="../site.js?v=4.11.0" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-    <script src="../build.js?v=4.9.0" defer></script>
+    <script src="../build.js?v=4.11.0" defer></script>
 </body>
 </html>

@@ -24,7 +24,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="landing.css?v=4.10.0">
+    <link rel="stylesheet" href="landing.css?v=4.11.0">
     <script src="/assets/analytics.js" defer></script>
 </head>
 <body class="page-whatsnew">
@@ -57,10 +57,6 @@
                             <h3 class="hl hl-l">Two more services to track</h3>
                             <p class="lede">Add a Google account to see your Gemini 5-hour and weekly limits. Your Mac reads your Antigravity quota with Google’s own tool, and your iPhone, iPad and Apple Watch show it too. Both are in beta, under Add Account, then Google.</p>
                         </div>
-                        <div class="stage" aria-hidden="true">
-                            <div class="c1"><span class="g-tag">Personal <b>Beta</b></span><img src="Assets/v4/ios-gemini-card.png" alt="Account card with its current session at 35% and its weekly limit at 51%" width="1224" height="650"></div>
-                            <div class="c2"><span class="g-tag">MacBook Pro <b>Beta</b></span><img src="Assets/v4/ios-antigravity-card.png" alt="Account card with weekly and 5-hour quotas for two groups of models" width="1224" height="1195"></div>
-                        </div>
                     </div>
                 </div>
 
@@ -91,19 +87,19 @@
                 <div class="wn-scene">
                     <div class="wn-scene-head reveal">
                         <h3 class="hl hl-m">Different ways to see your usage</h3>
-                        <p>Pick Minimal, Detailed or Chart, and every account you track appears in one stack in that style. Click a card to switch accounts on that device.</p>
+                        <p>Pick Minimal, Detailed or Chart, and every account you track appears in one stack in that style. Click a card to switch accounts on that device. Shown here with one account.</p>
                     </div>
                     <div class="styles" id="styles">
                         <button type="button" class="style" aria-current="false" data-style="minimal">
-                            <img src="Assets/v4/mac-popover-stack-codex.png" alt="Minimal style: the active account in full, the other two as one line each" width="326" height="449">
+                            <img src="Assets/v4/ios-stack-minimal.webp" alt="Minimal style on iPhone: session and week side by side" width="1224" height="532">
                             <div><b>Minimal</b></div>
                         </button>
                         <button type="button" class="style" aria-current="true" data-style="detailed">
-                            <img src="Assets/v4/mac-popover-stack.png" alt="Detailed style: the active account in full, the other two with their own bars" width="326" height="533">
+                            <img src="Assets/v4/ios-stack.webp" alt="Detailed style on iPhone: session and week, each with its own bar and reset time" width="1224" height="650">
                             <div><b>Detailed</b></div>
                         </button>
                         <button type="button" class="style" aria-current="false" data-style="chart">
-                            <img src="Assets/v4/mac-popover-chart.png" alt="Chart style: the session drawn live for the active account, a small chart for each of the others" width="326" height="497">
+                            <img src="Assets/v4/ios-stack-chart.webp" alt="Chart style on iPhone: the current session drawn live, with its projection" width="1224" height="690">
                             <div><b>Chart</b></div>
                         </button>
                     </div>
@@ -115,10 +111,6 @@
                         <div class="copy reveal">
                             <h3 class="hl hl-l">More than one service</h3>
                             <p class="lede">Sign in with ChatGPT and see your Codex session and weekly limits right beside Claude’s, in the popover, the Dashboard, widgets and alerts.</p>
-                        </div>
-                        <div class="stage" aria-hidden="true">
-                            <div class="c1"><img src="Assets/v4/ios-codex-card.png" alt="iPhone account card with its session and weekly limits"></div>
-                            <div class="c2"><img src="Assets/v4/ios-codex-chart.png" alt="iPhone chart of an account&#39;s usage in the current session"></div>
                         </div>
                     </div>
                 </div>
@@ -132,26 +124,24 @@
                         <article class="tile tile-styles">
                             <div class="art">
                                 <img class="mb" src="Assets/v4/mac-menubar-dark.png" alt="">
-                                <img src="Assets/v4/mac-popover-stack-codex.png" alt="Mac menu bar popover with one account in full and two below it">
-                                <img src="Assets/v4/mac-popover-stack.png" alt="Mac menu bar popover with one account in full and the others with their own bars">
-                                <img src="Assets/v4/mac-popover-chart.png" alt="Mac menu bar popover in the Chart view style, drawing the current session">
+                                <img src="Assets/v4/mac-popover.webp" alt="Mac menu bar popover with the session and weekly limits as bars">
+                                <img src="Assets/v4/mac-popover-chart.webp" alt="Mac menu bar popover in the Chart view style, drawing the current session">
                                 <div class="fade"></div>
                             </div>
                             <h3>Three view styles</h3>
                             <p>Minimal, Detailed, Chart</p>
                         </article>
                         <article class="tile tile-chatgpt">
-                            <div class="art"><img src="Assets/v4/ios-codex-card.png" alt="iPhone account card with its session and weekly limits"><div class="fade"></div></div>
                             <h3>More than one service</h3>
                             <p>Every account side by side</p>
                         </article>
                         <article class="tile tile-settings">
-                            <div class="art"><img class="mb" src="Assets/v4/mac-menubar-dark.png" alt=""><img src="Assets/v4/mac-alerts.png" alt="The redesigned Mac Settings window on its Alerts tab"><div class="fade"></div></div>
+                            <div class="art"><img class="mb" src="Assets/v4/mac-menubar-dark.png" alt=""><img src="Assets/v4/mac-alerts-rules.webp" alt="Alert rules in the redesigned Mac Settings window"><div class="fade"></div></div>
                             <h3>Redesigned Settings</h3>
                             <p>Six clear tabs</p>
                         </article>
                         <article class="tile tile-menubar">
-                            <div class="art"><img class="mb" src="Assets/v4/mac-menubar-accounts.png" alt=""><img src="Assets/v4/mac-menubar-segments.png" alt="Several accounts side by side in the Mac menu bar"><div class="fade"></div></div>
+                            <div class="art"><img class="mb" src="Assets/v4/mac-menubar-accounts.png" alt=""><img src="Assets/v4/mac-menubar-segments.webp" alt="Several accounts side by side in the Mac menu bar"><div class="fade"></div></div>
                             <h3>Accounts in the menu bar</h3>
                             <p>Several accounts side by side, on the Mac</p>
                         </article>
@@ -161,8 +151,8 @@
                         </article>
                         <article class="tile tile-devices">
                             <div class="art">
-                                <img class="pad" src="Assets/v4/ipad-main.png" alt="Usage on iPad">
-                                <img class="ph" src="Assets/v4/ios-main-screen.png" alt="Usage on iPhone">
+                                <img class="pad" src="Assets/v4/ios-session-chart.webp" alt="Chart of the current session and week on iPhone">
+                                <img class="ph" src="Assets/v4/ios-hero-card.webp" alt="Usage on iPhone showing the session and weekly usage limits with reset times">
                                 <div class="fade"></div>
                             </div>
                             <h3>On iPhone and iPad</h3>
@@ -207,6 +197,6 @@
         </footer>
     </main>
 
-    <script src="site.js?v=4.10.0" defer></script>
+    <script src="site.js?v=4.11.0" defer></script>
 </body>
 </html>

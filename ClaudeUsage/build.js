@@ -1,7 +1,6 @@
 /* The opening: the page builds itself. An empty Mac screen with only the menu bar, the pointer
-   comes in and clicks the app's status item, the popover opens on three accounts with ChatGPT
-   selected, the pointer picks the Claude account, then the screen becomes the hero's own Mac
-   screen and the rest of the page fades and moves in.
+   comes in and clicks the app's status item, the popover opens, then the screen becomes the
+   hero's own Mac screen and the rest of the page fades and moves in.
    GSAP drives it; without it, or when the gate in the page head says no, the page is just there. */
 (function () {
     'use strict';
@@ -24,7 +23,6 @@
 
     const $ = (s) => desk.querySelector(s);
     const bar = $('.desk-bar'), hl = $('.desk-hl'), pop = $('.desk-pop');
-    const popChatGPT = $('.desk-pop-chatgpt'), popClaude = $('.desk-pop-claude');
     const cursor = $('.desk-cursor'), ripple = $('.desk-ripple');
 
     // the desk wears the stage's own wallpaper and menu bar
@@ -36,15 +34,12 @@
 
     // geometry, as fractions of the screen width (see .mac-stage in landing.css): the real menu bar
     // is 2880 × 88, the app's status item is centred 828.5 px from its right edge, and the 326 px
-    // popover's arrow sits at 53% of its width
+    // popover's arrow sits at 53% of its width, counted from the right
     const BAR_K = 88 / 2880, ITEM_K = 828.5 / 2880, POP_W = 326, ARROW = 0.53;
     const vw = window.innerWidth, vh = window.innerHeight;
     const barH = vw * BAR_K;
     const itemX = vw * (1 - ITEM_K), itemY = barH / 2;
     const popRight = vw * ITEM_K - POP_W * ARROW;
-    const popLeft = vw - popRight - POP_W;
-    // the Personal card in the ChatGPT popover: its avatar row sits at 64.8% of the image's height
-    const personal = { x: popLeft + POP_W * 0.36, y: barH + 449 * 0.648 };
 
     gsap.set(desk, { left: 0, top: 0, width: vw, height: vh, right: 'auto', bottom: 'auto', borderRadius: 0 });
     gsap.set(pop, { top: barH, right: popRight, y: -(barH + 600) }); // hidden above the bar until the click
@@ -59,22 +54,17 @@
         tl.fromTo(ripple, { opacity: 0.9, scale: 0.4 }, { opacity: 0, scale: 1.6, duration: 0.45, ease: 'power2.out' }, at);
     };
 
-    // 1. the pointer appears, finds the status item and clicks it; the popover opens on ChatGPT
+    // 1. the pointer appears, finds the status item and clicks it; the popover opens
     tl.to(cursor, { opacity: 1, duration: 0.3 }, 0.5);
     click(2.0, itemX - 6, itemY + 6, 1.0);
     tl.to(hl, { opacity: 1, duration: 0.08 }, 2.0);
     tl.to(pop, { y: 0, duration: 0.7, ease: 'expo.out' }, 2.05);
 
-    // 2. the pointer picks the Claude account; the popover switches to it
-    click(3.6, personal.x, personal.y, 0.75);
-    tl.to(pop, { scale: 0.99, duration: 0.08, ease: 'power2.in', transformOrigin: '53% 0%' }, 3.6);
-    tl.to(pop, { scale: 1, duration: 0.25, ease: 'back.out(2.6)' }, 3.68);
-    tl.to(popChatGPT, { opacity: 0, duration: 0.22 }, 3.66);
-    tl.to(popClaude, { opacity: 1, duration: 0.22 }, 3.66);
-    tl.to(cursor, { x: personal.x - 320, y: personal.y + 260, opacity: 0, duration: 0.7, ease: 'power2.in' }, 4.2);
+    // 2. the pointer leaves the popover open
+    tl.to(cursor, { x: itemX - 330, y: itemY + 420, opacity: 0, duration: 0.7, ease: 'power2.in' }, 2.9);
 
     // 3. the screen becomes the hero's Mac screen; bar, highlight and popover land where the stage draws them
-    const T = 4.75, D = 1.05, E = 'power3.inOut';
+    const T = 3.45, D = 1.05, E = 'power3.inOut';
     tl.call(() => {
         const r = stage.getBoundingClientRect();
         const same = Math.abs(r.width - vw) < 2 && Math.abs(r.top) < 2 && Math.abs(r.left) < 2;

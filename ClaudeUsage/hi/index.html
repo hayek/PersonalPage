@@ -105,7 +105,7 @@
         } catch (e) {}
     })();
     </script>
-    <link rel="stylesheet" href="../landing.css?v=4.10.0">
+    <link rel="stylesheet" href="../landing.css?v=4.11.0">
     <script src="/assets/analytics.js" defer></script>
 </head>
 <body>
@@ -116,8 +116,7 @@
         <span class="desk-hl"></span>
         <span class="bar-clock" aria-hidden="true"></span>
         <div class="desk-pop">
-            <img class="desk-pop-chatgpt" src="../Assets/v4/mac-popover-stack-codex.webp" alt="" width="326" height="449">
-            <img class="desk-pop-claude" src="../Assets/v4/mac-popover-stack.webp" alt="" width="326" height="533">
+            <img src="../Assets/v4/mac-popover.webp" alt="" width="326" height="300">
         </div>
         <div class="desk-ripple"></div>
         <svg class="desk-cursor" viewBox="0 0 28 40"><path d="M3 2 L3 30 L10 23.5 L14.6 34.5 L19.4 32.4 L14.9 21.6 L24.5 21.6 Z" fill="#111" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/></svg>
@@ -165,9 +164,10 @@
                     <img class="stage-bar only-mac" src="../Assets/v4/mac-menubar-clay-live.webp" alt="" aria-hidden="true">
                     <span class="stage-hl only-mac" aria-hidden="true"></span>
                     <span class="bar-clock only-mac" aria-hidden="true"></span>
-                    <img class="stage-pop only-mac" src="../Assets/v4/mac-popover-stack.webp" alt="मेनू बार पॉपओवर: निजी खाते का 46% सत्र और 31% सप्ताह इस्तेमाल हुआ है, नीचे काम वाले दो खाते" width="326" height="533">
+                    <img class="stage-pop only-mac" src="../Assets/v4/mac-popover.webp" alt="मेनू बार पॉपओवर: निजी खाते का 46% सत्र और 31% सप्ताह इस्तेमाल हुआ है" width="326" height="300">
                     <div class="hero-phone only-ios" aria-hidden="true">
-                        <div class="device"><div class="screen"><img src="../Assets/v4/ios-main-screen.webp" alt="iPhone पर Usage, जिसमें रीसेट समय के साथ सत्र और साप्ताहिक उपयोग सीमाएँ हैं"><div class="island"></div></div></div>
+                        <img class="hero-card" src="../Assets/v4/ios-hero-card.webp" alt="iPhone पर Usage, जिसमें रीसेट समय के साथ सत्र और साप्ताहिक उपयोग सीमाएँ हैं" width="1224" height="650">
+                        <img class="hero-card" src="../Assets/v4/ios-session-chart.webp" alt="iPhone पर मौजूदा सत्र और सप्ताह का चार्ट" width="1224" height="896">
                         <img class="hero-widget" src="../Assets/v4/ios-widget-small.webp" alt="सत्र और साप्ताहिक उपयोग वाला छोटा iPhone होम स्क्रीन विजेट">
                     </div>
                 </div>
@@ -190,16 +190,11 @@
 
         <!-- ====== FEATURES: what the app does, shown rather than told ====== -->
         <section class="feats" id="features">
-            <article class="feat feat-1 reveal">
+            <article class="feat feat-1 reveal"><!-- no iPhone panel: there is no name-free capture with several accounts yet -->
                 <div class="panel only-mac panel-night" aria-hidden="true">
                     <img class="panel-bar" src="../Assets/v4/mac-menubar-accounts-live.webp" alt="">
                     <span class="bar-clock" aria-hidden="true"></span>
-                    <div class="panel-art"><img loading="lazy" decoding="async" class="p-card p-pop" src="../Assets/v4/mac-popover-chart.webp" alt="कई खातों और उनकी उपयोग सीमाओं वाला Mac मेनू बार पॉपओवर"></div>
-                </div>
-                <div class="panel panel-night panel-ios only-ios" aria-hidden="true">
-                    <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card i-stack" src="../Assets/v4/ios-stack.webp" alt="iPhone पर कई खातों का स्टैक, उनकी उपयोग सीमाओं के साथ">
-                    </div>
+                    <div class="panel-art"><img loading="lazy" decoding="async" class="p-card p-segments" src="../Assets/v4/mac-menubar-segments.webp" alt="Mac के मेनू बार में साथ-साथ तीन खाते, हर एक के सत्र और सप्ताह के उपयोग के साथ"></div>
                 </div>
                 <div class="feat-copy"><h3 class="hl">कई खाते, <br>एक जगह</h3><p>एक से ज़्यादा AI सेवाओं के अपने निजी और काम वाले खाते जोड़ें, और वे एक ही जगह स्टैक हो जाते हैं। हर खाते का अपना उपयोग, इतिहास और प्लान रहता है, और सभी बैकग्राउंड में रीफ़्रेश होते हैं, इसलिए आप जो भी खाता खोलें, वह पहले से अप-टू-डेट मिलता है।</p></div>
             </article>
@@ -208,14 +203,12 @@
                     <img loading="lazy" decoding="async" class="panel-bar" src="../Assets/v4/mac-menubar-mint-live.webp" alt="">
                     <span class="bar-clock" aria-hidden="true"></span>
                     <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card p-alerts-win" src="../Assets/v4/mac-alerts-window.webp" alt="Mac की सेटिंग्स विंडो में अलर्ट नियम, उपयोग स्तर और सीमा रीसेट के नियमों के साथ">
-                        <img loading="lazy" decoding="async" class="p-card p-notif" src="../Assets/v4/mac-notification.webp" alt="Mac सूचना: 5 घंटे का सत्र 80% पर, रीसेट होने के समय के साथ">
+                        <img loading="lazy" decoding="async" class="p-card p-alerts-win" src="../Assets/v4/mac-alerts-rules.webp" alt="Mac की सेटिंग्स विंडो में अलर्ट नियम, उपयोग स्तर और सीमा रीसेट के नियमों के साथ">
                     </div>
                 </div>
                 <div class="panel panel-mint panel-ios only-ios" aria-hidden="true">
                     <div class="panel-art">
-                        <div class="p-card i-alert-phone"><div class="device"><div class="screen"><img loading="lazy" decoding="async" src="../Assets/v4/ios-alerts-screen.webp" alt="iPhone पर अलर्ट नियम"><div class="island"></div></div></div></div>
-                        <img loading="lazy" decoding="async" class="p-card i-notif" src="../Assets/v4/ios-notification.webp" alt="iPhone सूचना: सत्र सीमा 80% पर, रीसेट होने के समय के साथ">
+                        <div class="p-card i-alert-phone"><div class="device"><div class="screen"><img loading="lazy" decoding="async" src="../Assets/v4/ios-alerts-editor.webp" alt="iPhone पर अलर्ट नियम"><div class="island"></div></div></div></div>
                     </div>
                 </div>
                 <div class="feat-copy"><h3 class="hl">आपके हिसाब से <br>अलर्ट</h3><p>जो अलर्ट चाहिए, उसे सीधे शब्दों में लिखें, जैसे “80% पर मुझे बताओ”, और ऐप उसे नियम में बदल देता है। सीमा खत्म होने से पहले, जब आपकी रफ़्तार सीमा छूने वाली हो, या रीसेट होते ही सूचना पाएँ।</p></div>
@@ -252,7 +245,7 @@
                             <div class="ls-widgets">
                                 <div class="ls-circ"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" class="tr"/><circle cx="18" cy="18" r="15.5" class="v" stroke-dasharray="44.8 97.4"/></svg><b>46%</b><span>सत्र</span></div>
                                 <div class="ls-circ"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" class="tr"/><circle cx="18" cy="18" r="15.5" class="v" stroke-dasharray="30.2 97.4"/></svg><b>31%</b><span>साप्ताहिक</span></div>
-                                <div class="ls-rect"><b>निजी · Max 5x</b><div class="ls-row"><span>सत्र</span><span>46%</span></div><i style="--p: 46%"></i><div class="ls-row"><span>साप्ताहिक</span><span>31%</span></div><i style="--p: 31%"></i></div>
+                                <div class="ls-rect"><b>निजी · Pro</b><div class="ls-row"><span>सत्र</span><span>46%</span></div><i style="--p: 46%"></i><div class="ls-row"><span>साप्ताहिक</span><span>31%</span></div><i style="--p: 31%"></i></div>
                             </div>
                             <div class="ls-btn ls-btn-l"><svg viewBox="0 0 24 24"><path d="M8 2h8v4l-2 3v13h-4V9L8 6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
                             <div class="ls-btn ls-btn-r"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div>
@@ -268,8 +261,9 @@
             <article class="feat feat-5 reveal">
                 <div class="panel only-mac panel-clay panel-devices" aria-hidden="true">
                     <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card p-ipad" src="../Assets/v4/ipad-main.webp" alt="iPad पर Usage, खातों के स्टैक और उपयोग चार्ट के साथ">
-                        <div class="p-card p-phone"><div class="device"><div class="screen"><img loading="lazy" decoding="async" src="../Assets/v4/ios-main-screen.webp" alt="iPhone पर Usage, जिसमें रीसेट समय के साथ सत्र और साप्ताहिक उपयोग सीमाएँ हैं"><div class="island"></div></div></div></div>
+                        <img loading="lazy" decoding="async" class="p-card d-chart" src="../Assets/v4/ios-session-chart.webp" alt="iPhone पर मौजूदा सत्र और सप्ताह का चार्ट">
+                        <img loading="lazy" decoding="async" class="p-card d-card" src="../Assets/v4/ios-hero-card.webp" alt="iPhone पर Usage, जिसमें रीसेट समय के साथ सत्र और साप्ताहिक उपयोग सीमाएँ हैं">
+                        <img loading="lazy" decoding="async" class="p-card d-widget" src="../Assets/v4/ios-widget-small.webp" alt="उपयोग रिंग्स वाला छोटा iPhone होम स्क्रीन विजेट">
                         <img loading="lazy" decoding="async" class="p-card p-watch" src="../Assets/appleWatchV2.webp" alt="सत्र और साप्ताहिक उपयोग दिखाते Apple Watch कॉम्प्लिकेशन">
                     </div>
                 </div>
@@ -278,9 +272,10 @@
                     <span class="stage-hl"></span>
                     <span class="bar-clock" aria-hidden="true"></span>
                     <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card i-ipad" src="../Assets/v4/ipad-main.webp" alt="iPad पर Usage, खातों के स्टैक और उपयोग चार्ट के साथ">
+                        <img loading="lazy" decoding="async" class="p-card i-d-chart" src="../Assets/v4/ios-session-chart.webp" alt="iPhone पर मौजूदा सत्र और सप्ताह का चार्ट">
+                        <img loading="lazy" decoding="async" class="p-card i-d-card" src="../Assets/v4/ios-hero-card.webp" alt="iPhone पर Usage, जिसमें रीसेट समय के साथ सत्र और साप्ताहिक उपयोग सीमाएँ हैं">
                         <img loading="lazy" decoding="async" class="p-card i-watch" src="../Assets/appleWatchV2.webp" alt="सत्र और साप्ताहिक उपयोग दिखाते Apple Watch कॉम्प्लिकेशन">
-                        <img loading="lazy" decoding="async" class="p-card i-mac" src="../Assets/v4/mac-popover-stack.webp" alt="कई खातों और उनकी उपयोग सीमाओं वाला Mac मेनू बार पॉपओवर">
+                        <img loading="lazy" decoding="async" class="p-card i-mac" src="../Assets/v4/mac-popover.webp" alt="मेनू बार पॉपओवर: निजी खाते का 46% सत्र और 31% सप्ताह इस्तेमाल हुआ है">
                     </div>
                 </div>
                 <div class="feat-copy"><h3 class="hl"><span class="only-mac">iPhone, iPad <br>और Apple Watch</span><span class="only-ios">iPad, Apple Watch <br>और Mac</span></h3><p><span class="only-mac">अपने iPhone या iPad पर साइन इन करें, Mac की ज़रूरत नहीं। वही खाते, चार्ट और अलर्ट मिलते हैं, साथ में होम स्क्रीन और लॉक स्क्रीन विजेट और आपकी घड़ी पर कॉम्प्लिकेशन भी, सब कुछ iCloud से सिंक।</span><span class="only-ios">iPad की बड़ी स्क्रीन पर पूरा ऐप मिलता है, आपकी घड़ी किसी भी वॉच फ़ेस पर सीमाएँ दिखाती है, और Mac ऐप उन्हें मेनू बार में रखता है। सब कुछ आपके अपने iCloud से सिंक होता है।</span></p></div>
@@ -618,8 +613,8 @@
         </footer>
     </main>
 
-    <script src="../site.js?v=4.10.0" defer></script>
+    <script src="../site.js?v=4.11.0" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-    <script src="../build.js?v=4.9.0" defer></script>
+    <script src="../build.js?v=4.11.0" defer></script>
 </body>
 </html>

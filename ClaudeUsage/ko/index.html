@@ -105,7 +105,7 @@
         } catch (e) {}
     })();
     </script>
-    <link rel="stylesheet" href="../landing.css?v=4.10.0">
+    <link rel="stylesheet" href="../landing.css?v=4.11.0">
     <script src="/assets/analytics.js" defer></script>
 </head>
 <body>
@@ -116,8 +116,7 @@
         <span class="desk-hl"></span>
         <span class="bar-clock" aria-hidden="true"></span>
         <div class="desk-pop">
-            <img class="desk-pop-chatgpt" src="../Assets/v4/mac-popover-stack-codex.webp" alt="" width="326" height="449">
-            <img class="desk-pop-claude" src="../Assets/v4/mac-popover-stack.webp" alt="" width="326" height="533">
+            <img src="../Assets/v4/mac-popover.webp" alt="" width="326" height="300">
         </div>
         <div class="desk-ripple"></div>
         <svg class="desk-cursor" viewBox="0 0 28 40"><path d="M3 2 L3 30 L10 23.5 L14.6 34.5 L19.4 32.4 L14.9 21.6 L24.5 21.6 Z" fill="#111" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/></svg>
@@ -165,9 +164,10 @@
                     <img class="stage-bar only-mac" src="../Assets/v4/mac-menubar-clay-live.webp" alt="" aria-hidden="true">
                     <span class="stage-hl only-mac" aria-hidden="true"></span>
                     <span class="bar-clock only-mac" aria-hidden="true"></span>
-                    <img class="stage-pop only-mac" src="../Assets/v4/mac-popover-stack.webp" alt="메뉴 막대 팝오버: 개인 계정이 세션의 46%, 주간의 31%를 사용 중이며, 그 아래에 업무용 계정 두 개" width="326" height="533">
+                    <img class="stage-pop only-mac" src="../Assets/v4/mac-popover.webp" alt="메뉴 막대 팝오버: 개인 계정이 세션의 46%, 주간의 31%를 사용 중" width="326" height="300">
                     <div class="hero-phone only-ios" aria-hidden="true">
-                        <div class="device"><div class="screen"><img src="../Assets/v4/ios-main-screen.webp" alt="세션 및 주간 사용 한도와 초기화 시간을 보여 주는 iPhone의 Usage"><div class="island"></div></div></div>
+                        <img class="hero-card" src="../Assets/v4/ios-hero-card.webp" alt="세션 및 주간 사용 한도와 초기화 시간을 보여 주는 iPhone의 Usage" width="1224" height="650">
+                        <img class="hero-card" src="../Assets/v4/ios-session-chart.webp" alt="iPhone에서 보는 현재 세션과 주간 차트" width="1224" height="896">
                         <img class="hero-widget" src="../Assets/v4/ios-widget-small.webp" alt="세션 및 주간 사용량을 보여 주는 iPhone 홈 화면 소형 위젯">
                     </div>
                 </div>
@@ -190,16 +190,11 @@
 
         <!-- ====== FEATURES: what the app does, shown rather than told ====== -->
         <section class="feats" id="features">
-            <article class="feat feat-1 reveal">
+            <article class="feat feat-1 reveal"><!-- no iPhone panel: there is no name-free capture with several accounts yet -->
                 <div class="panel only-mac panel-night" aria-hidden="true">
                     <img class="panel-bar" src="../Assets/v4/mac-menubar-accounts-live.webp" alt="">
                     <span class="bar-clock" aria-hidden="true"></span>
-                    <div class="panel-art"><img loading="lazy" decoding="async" class="p-card p-pop" src="../Assets/v4/mac-popover-chart.webp" alt="여러 계정과 사용 한도를 보여 주는 Mac 메뉴 막대 팝오버"></div>
-                </div>
-                <div class="panel panel-night panel-ios only-ios" aria-hidden="true">
-                    <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card i-stack" src="../Assets/v4/ios-stack.webp" alt="여러 계정과 사용 한도를 보여 주는 iPhone 계정 스택">
-                    </div>
+                    <div class="panel-art"><img loading="lazy" decoding="async" class="p-card p-segments" src="../Assets/v4/mac-menubar-segments.webp" alt="Mac 메뉴 막대에 나란히 있는 세 계정, 각각의 세션 및 주간 사용량 표시"></div>
                 </div>
                 <div class="feat-copy"><h3 class="hl">다중 계정<br>지원</h3><p>여러 AI 서비스의 개인 계정과 업무용 계정을 추가하면 한곳에 모아 보여 줍니다. 사용량, 기록, 요금제는 계정마다 따로 관리되고 모든 계정이 백그라운드에서 새로 고쳐지므로, 어떤 계정을 열어도 이미 최신 상태입니다.</p></div>
             </article>
@@ -208,14 +203,12 @@
                     <img loading="lazy" decoding="async" class="panel-bar" src="../Assets/v4/mac-menubar-mint-live.webp" alt="">
                     <span class="bar-clock" aria-hidden="true"></span>
                     <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card p-alerts-win" src="../Assets/v4/mac-alerts-window.webp" alt="Mac 설정 윈도우의 알림 규칙: 사용량 임계값과 한도 초기화에 대한 규칙">
-                        <img loading="lazy" decoding="async" class="p-card p-notif" src="../Assets/v4/mac-notification.webp" alt="Mac 알림: 5시간 세션 80% 도달, 초기화 시간 표시">
+                        <img loading="lazy" decoding="async" class="p-card p-alerts-win" src="../Assets/v4/mac-alerts-rules.webp" alt="Mac 설정 윈도우의 알림 규칙: 사용량 임계값과 한도 초기화에 대한 규칙">
                     </div>
                 </div>
                 <div class="panel panel-mint panel-ios only-ios" aria-hidden="true">
                     <div class="panel-art">
-                        <div class="p-card i-alert-phone"><div class="device"><div class="screen"><img loading="lazy" decoding="async" src="../Assets/v4/ios-alerts-screen.webp" alt="iPhone의 알림 규칙"><div class="island"></div></div></div></div>
-                        <img loading="lazy" decoding="async" class="p-card i-notif" src="../Assets/v4/ios-notification.webp" alt="iPhone 알림: 세션 한도 80% 도달, 초기화 시간 표시">
+                        <div class="p-card i-alert-phone"><div class="device"><div class="screen"><img loading="lazy" decoding="async" src="../Assets/v4/ios-alerts-editor.webp" alt="iPhone의 알림 규칙"><div class="island"></div></div></div></div>
                     </div>
                 </div>
                 <div class="feat-copy"><h3 class="hl">원하는 대로<br>맞춤 알림</h3><p>“80%에서 알려 줘”처럼 원하는 알림을 평소 쓰는 말로 적으면 앱이 규칙으로 바꿔 줍니다. 한도가 소진되기 전, 한도에 도달할 페이스일 때, 또는 한도가 초기화되는 순간 알림을 받아 보세요.</p></div>
@@ -252,7 +245,7 @@
                             <div class="ls-widgets">
                                 <div class="ls-circ"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" class="tr"/><circle cx="18" cy="18" r="15.5" class="v" stroke-dasharray="44.8 97.4"/></svg><b>46%</b><span>세션</span></div>
                                 <div class="ls-circ"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" class="tr"/><circle cx="18" cy="18" r="15.5" class="v" stroke-dasharray="30.2 97.4"/></svg><b>31%</b><span>주간</span></div>
-                                <div class="ls-rect"><b>개인 · Max 5x</b><div class="ls-row"><span>세션</span><span>46%</span></div><i style="--p: 46%"></i><div class="ls-row"><span>주간</span><span>31%</span></div><i style="--p: 31%"></i></div>
+                                <div class="ls-rect"><b>개인 · Pro</b><div class="ls-row"><span>세션</span><span>46%</span></div><i style="--p: 46%"></i><div class="ls-row"><span>주간</span><span>31%</span></div><i style="--p: 31%"></i></div>
                             </div>
                             <div class="ls-btn ls-btn-l"><svg viewBox="0 0 24 24"><path d="M8 2h8v4l-2 3v13h-4V9L8 6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
                             <div class="ls-btn ls-btn-r"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div>
@@ -268,8 +261,9 @@
             <article class="feat feat-5 reveal">
                 <div class="panel only-mac panel-clay panel-devices" aria-hidden="true">
                     <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card p-ipad" src="../Assets/v4/ipad-main.webp" alt="계정 스택과 사용량 차트를 보여 주는 iPad의 Usage">
-                        <div class="p-card p-phone"><div class="device"><div class="screen"><img loading="lazy" decoding="async" src="../Assets/v4/ios-main-screen.webp" alt="세션 및 주간 사용 한도와 초기화 시간을 보여 주는 iPhone의 Usage"><div class="island"></div></div></div></div>
+                        <img loading="lazy" decoding="async" class="p-card d-chart" src="../Assets/v4/ios-session-chart.webp" alt="iPhone에서 보는 현재 세션과 주간 차트">
+                        <img loading="lazy" decoding="async" class="p-card d-card" src="../Assets/v4/ios-hero-card.webp" alt="세션 및 주간 사용 한도와 초기화 시간을 보여 주는 iPhone의 Usage">
+                        <img loading="lazy" decoding="async" class="p-card d-widget" src="../Assets/v4/ios-widget-small.webp" alt="사용량을 링으로 보여 주는 iPhone 홈 화면 소형 위젯">
                         <img loading="lazy" decoding="async" class="p-card p-watch" src="../Assets/appleWatchV2.webp" alt="세션 및 주간 사용량을 보여 주는 Apple Watch 컴플리케이션">
                     </div>
                 </div>
@@ -278,9 +272,10 @@
                     <span class="stage-hl"></span>
                     <span class="bar-clock" aria-hidden="true"></span>
                     <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card i-ipad" src="../Assets/v4/ipad-main.webp" alt="계정 스택과 사용량 차트를 보여 주는 iPad의 Usage">
+                        <img loading="lazy" decoding="async" class="p-card i-d-chart" src="../Assets/v4/ios-session-chart.webp" alt="iPhone에서 보는 현재 세션과 주간 차트">
+                        <img loading="lazy" decoding="async" class="p-card i-d-card" src="../Assets/v4/ios-hero-card.webp" alt="세션 및 주간 사용 한도와 초기화 시간을 보여 주는 iPhone의 Usage">
                         <img loading="lazy" decoding="async" class="p-card i-watch" src="../Assets/appleWatchV2.webp" alt="세션 및 주간 사용량을 보여 주는 Apple Watch 컴플리케이션">
-                        <img loading="lazy" decoding="async" class="p-card i-mac" src="../Assets/v4/mac-popover-stack.webp" alt="여러 계정과 사용 한도를 보여 주는 Mac 메뉴 막대 팝오버">
+                        <img loading="lazy" decoding="async" class="p-card i-mac" src="../Assets/v4/mac-popover.webp" alt="메뉴 막대 팝오버: 개인 계정이 세션의 46%, 주간의 31%를 사용 중">
                     </div>
                 </div>
                 <div class="feat-copy"><h3 class="hl"><span class="only-mac">iPhone, iPad<br>그리고 Apple Watch</span><span class="only-ios">iPad, Apple Watch<br>그리고 Mac</span></h3><p><span class="only-mac">Mac 없이도 iPhone이나 iPad에서 바로 로그인할 수 있습니다. 같은 계정, 차트, 알림은 물론 홈 화면과 잠금 화면 위젯, Apple Watch 컴플리케이션까지 사용할 수 있으며, 모든 것이 iCloud로 동기화됩니다.</span><span class="only-ios">iPad에서는 큰 화면으로 앱의 모든 기능을 사용하고, Apple Watch에서는 어떤 시계 페이스에서든 한도를 확인할 수 있으며, Mac 앱은 한도를 메뉴 막대에 띄워 둡니다. 모든 것이 나의 iCloud로 동기화됩니다.</span></p></div>
@@ -618,8 +613,8 @@
         </footer>
     </main>
 
-    <script src="../site.js?v=4.10.0" defer></script>
+    <script src="../site.js?v=4.11.0" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-    <script src="../build.js?v=4.9.0" defer></script>
+    <script src="../build.js?v=4.11.0" defer></script>
 </body>
 </html>

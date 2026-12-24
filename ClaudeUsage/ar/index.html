@@ -105,7 +105,7 @@
         } catch (e) {}
     })();
     </script>
-    <link rel="stylesheet" href="../landing.css?v=4.10.0">
+    <link rel="stylesheet" href="../landing.css?v=4.11.0">
     <script src="/assets/analytics.js" defer></script>
 </head>
 <body>
@@ -116,8 +116,7 @@
         <span class="desk-hl"></span>
         <span class="bar-clock" aria-hidden="true"></span>
         <div class="desk-pop">
-            <img class="desk-pop-chatgpt" src="../Assets/v4/mac-popover-stack-codex.webp" alt="" width="326" height="449">
-            <img class="desk-pop-claude" src="../Assets/v4/mac-popover-stack.webp" alt="" width="326" height="533">
+            <img src="../Assets/v4/mac-popover.webp" alt="" width="326" height="300">
         </div>
         <div class="desk-ripple"></div>
         <svg class="desk-cursor" viewBox="0 0 28 40"><path d="M3 2 L3 30 L10 23.5 L14.6 34.5 L19.4 32.4 L14.9 21.6 L24.5 21.6 Z" fill="#111" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/></svg>
@@ -165,9 +164,10 @@
                     <img class="stage-bar only-mac" src="../Assets/v4/mac-menubar-clay-live.webp" alt="" aria-hidden="true">
                     <span class="stage-hl only-mac" aria-hidden="true"></span>
                     <span class="bar-clock only-mac" aria-hidden="true"></span>
-                    <img class="stage-pop only-mac" src="../Assets/v4/mac-popover-stack.webp" alt="القائمة المنبثقة في شريط القوائم: الحساب الشخصي عند 46% من الجلسة و31% من الأسبوع، وتحته حسابا عمل" width="326" height="533">
+                    <img class="stage-pop only-mac" src="../Assets/v4/mac-popover.webp" alt="القائمة المنبثقة في شريط القوائم: الحساب الشخصي عند 46% من الجلسة و31% من الأسبوع" width="326" height="300">
                     <div class="hero-phone only-ios" aria-hidden="true">
-                        <div class="device"><div class="screen"><img src="../Assets/v4/ios-main-screen.webp" alt="Usage على iPhone يعرض حدود الاستخدام للجلسة وللأسبوع مع أوقات إعادة التعيين"><div class="island"></div></div></div>
+                        <img class="hero-card" src="../Assets/v4/ios-hero-card.webp" alt="Usage على iPhone يعرض حدود الاستخدام للجلسة وللأسبوع مع أوقات إعادة التعيين" width="1224" height="650">
+                        <img class="hero-card" src="../Assets/v4/ios-session-chart.webp" alt="مخطط الجلسة الحالية والأسبوع على iPhone" width="1224" height="896">
                         <img class="hero-widget" src="../Assets/v4/ios-widget-small.webp" alt="ويدجت صغيرة على الشاشة الرئيسية في iPhone تعرض الاستخدام للجلسة وللأسبوع">
                     </div>
                 </div>
@@ -190,16 +190,11 @@
 
         <!-- ====== FEATURES: what the app does, shown rather than told ====== -->
         <section class="feats" id="features">
-            <article class="feat feat-1 reveal">
+            <article class="feat feat-1 reveal"><!-- no iPhone panel: there is no name-free capture with several accounts yet -->
                 <div class="panel only-mac panel-night" aria-hidden="true">
                     <img class="panel-bar" src="../Assets/v4/mac-menubar-accounts-live.webp" alt="">
                     <span class="bar-clock" aria-hidden="true"></span>
-                    <div class="panel-art"><img loading="lazy" decoding="async" class="p-card p-pop" src="../Assets/v4/mac-popover-chart.webp" alt="القائمة المنبثقة في شريط القوائم على Mac مع عدة حسابات وحدود استخدامها"></div>
-                </div>
-                <div class="panel panel-night panel-ios only-ios" aria-hidden="true">
-                    <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card i-stack" src="../Assets/v4/ios-stack.webp" alt="مجموعة الحسابات على iPhone تضم عدة حسابات وحدود استخدامها">
-                    </div>
+                    <div class="panel-art"><img loading="lazy" decoding="async" class="p-card p-segments" src="../Assets/v4/mac-menubar-segments.webp" alt="ثلاثة حسابات جنبًا إلى جنب في شريط قوائم Mac، لكل منها استخدام الجلسة والأسبوع"></div>
                 </div>
                 <div class="feat-copy"><h3 class="hl">دعم حسابات <br>متعددة</h3><p>أضف حساباتك الشخصية وحسابات العمل من أكثر من خدمة ذكاء اصطناعي، لتجتمع كلها في مكان واحد. لكل حساب استخدامه وسجله وخطته، وتتحدّث جميعها في الخلفية، فيكون الحساب الذي تفتحه محدّثًا دائمًا.</p></div>
             </article>
@@ -208,14 +203,12 @@
                     <img loading="lazy" decoding="async" class="panel-bar" src="../Assets/v4/mac-menubar-mint-live.webp" alt="">
                     <span class="bar-clock" aria-hidden="true"></span>
                     <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card p-alerts-win" src="../Assets/v4/mac-alerts-window.webp" alt="قواعد التنبيه في نافذة الإعدادات على Mac، مع قواعد لعتبات الاستخدام ولإعادة تعيين الحدود">
-                        <img loading="lazy" decoding="async" class="p-card p-notif" src="../Assets/v4/mac-notification.webp" alt="إشعار على Mac: الجلسة ذات الـ 5 ساعات عند 80%، مع وقت إعادة التعيين">
+                        <img loading="lazy" decoding="async" class="p-card p-alerts-win" src="../Assets/v4/mac-alerts-rules.webp" alt="قواعد التنبيه في نافذة الإعدادات على Mac، مع قواعد لعتبات الاستخدام ولإعادة تعيين الحدود">
                     </div>
                 </div>
                 <div class="panel panel-mint panel-ios only-ios" aria-hidden="true">
                     <div class="panel-art">
-                        <div class="p-card i-alert-phone"><div class="device"><div class="screen"><img loading="lazy" decoding="async" src="../Assets/v4/ios-alerts-screen.webp" alt="قواعد التنبيه على iPhone"><div class="island"></div></div></div></div>
-                        <img loading="lazy" decoding="async" class="p-card i-notif" src="../Assets/v4/ios-notification.webp" alt="إشعار على iPhone: حد الجلسة عند 80%، مع وقت إعادة التعيين">
+                        <div class="p-card i-alert-phone"><div class="device"><div class="screen"><img loading="lazy" decoding="async" src="../Assets/v4/ios-alerts-editor.webp" alt="قواعد التنبيه على iPhone"><div class="island"></div></div></div></div>
                     </div>
                 </div>
                 <div class="feat-copy"><h3 class="hl">تنبيهات <br>حسب رغبتك</h3><p>صِف التنبيه الذي تريده بكلمات بسيطة، مثل «نبّهني عند 80%»، ويحوّله التطبيق إلى قاعدة. احصل على إشعار قبل أن ينفد الحد، أو عندما تشير وتيرتك إلى أنك ستبلغه، أو لحظة إعادة تعيينه.</p></div>
@@ -252,7 +245,7 @@
                             <div class="ls-widgets">
                                 <div class="ls-circ"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" class="tr"/><circle cx="18" cy="18" r="15.5" class="v" stroke-dasharray="44.8 97.4"/></svg><b>46%</b><span>جلسة</span></div>
                                 <div class="ls-circ"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5" class="tr"/><circle cx="18" cy="18" r="15.5" class="v" stroke-dasharray="30.2 97.4"/></svg><b>31%</b><span>أسبوعي</span></div>
-                                <div class="ls-rect"><b>شخصي · Max 5x</b><div class="ls-row"><span>الجلسة</span><span>46%</span></div><i style="--p: 46%"></i><div class="ls-row"><span>أسبوعي</span><span>31%</span></div><i style="--p: 31%"></i></div>
+                                <div class="ls-rect"><b>شخصي · Pro</b><div class="ls-row"><span>الجلسة</span><span>46%</span></div><i style="--p: 46%"></i><div class="ls-row"><span>أسبوعي</span><span>31%</span></div><i style="--p: 31%"></i></div>
                             </div>
                             <div class="ls-btn ls-btn-l"><svg viewBox="0 0 24 24"><path d="M8 2h8v4l-2 3v13h-4V9L8 6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
                             <div class="ls-btn ls-btn-r"><svg viewBox="0 0 24 24"><path d="M4 8h3l2-2.5h6L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></div>
@@ -268,8 +261,9 @@
             <article class="feat feat-5 reveal">
                 <div class="panel only-mac panel-clay panel-devices" aria-hidden="true">
                     <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card p-ipad" src="../Assets/v4/ipad-main.webp" alt="Usage على iPad مع مجموعة الحسابات ومخططات الاستخدام">
-                        <div class="p-card p-phone"><div class="device"><div class="screen"><img loading="lazy" decoding="async" src="../Assets/v4/ios-main-screen.webp" alt="Usage على iPhone يعرض حدود الاستخدام للجلسة وللأسبوع مع أوقات إعادة التعيين"><div class="island"></div></div></div></div>
+                        <img loading="lazy" decoding="async" class="p-card d-chart" src="../Assets/v4/ios-session-chart.webp" alt="مخطط الجلسة الحالية والأسبوع على iPhone">
+                        <img loading="lazy" decoding="async" class="p-card d-card" src="../Assets/v4/ios-hero-card.webp" alt="Usage على iPhone يعرض حدود الاستخدام للجلسة وللأسبوع مع أوقات إعادة التعيين">
+                        <img loading="lazy" decoding="async" class="p-card d-widget" src="../Assets/v4/ios-widget-small.webp" alt="ويدجت صغيرة على الشاشة الرئيسية في iPhone بحلقات للاستخدام">
                         <img loading="lazy" decoding="async" class="p-card p-watch" src="../Assets/appleWatchV2.webp" alt="مضاعفات Apple Watch تعرض الاستخدام للجلسة وللأسبوع">
                     </div>
                 </div>
@@ -278,9 +272,10 @@
                     <span class="stage-hl"></span>
                     <span class="bar-clock" aria-hidden="true"></span>
                     <div class="panel-art">
-                        <img loading="lazy" decoding="async" class="p-card i-ipad" src="../Assets/v4/ipad-main.webp" alt="Usage على iPad مع مجموعة الحسابات ومخططات الاستخدام">
+                        <img loading="lazy" decoding="async" class="p-card i-d-chart" src="../Assets/v4/ios-session-chart.webp" alt="مخطط الجلسة الحالية والأسبوع على iPhone">
+                        <img loading="lazy" decoding="async" class="p-card i-d-card" src="../Assets/v4/ios-hero-card.webp" alt="Usage على iPhone يعرض حدود الاستخدام للجلسة وللأسبوع مع أوقات إعادة التعيين">
                         <img loading="lazy" decoding="async" class="p-card i-watch" src="../Assets/appleWatchV2.webp" alt="مضاعفات Apple Watch تعرض الاستخدام للجلسة وللأسبوع">
-                        <img loading="lazy" decoding="async" class="p-card i-mac" src="../Assets/v4/mac-popover-stack.webp" alt="القائمة المنبثقة في شريط القوائم على Mac مع عدة حسابات وحدود استخدامها">
+                        <img loading="lazy" decoding="async" class="p-card i-mac" src="../Assets/v4/mac-popover.webp" alt="القائمة المنبثقة في شريط القوائم: الحساب الشخصي عند 46% من الجلسة و31% من الأسبوع">
                     </div>
                 </div>
                 <div class="feat-copy"><h3 class="hl"><span class="only-mac">iPhone وiPad <br>وApple Watch</span><span class="only-ios">iPad وApple Watch <br>وMac</span></h3><p><span class="only-mac">سجّل الدخول على iPhone أو iPad مباشرةً، دون الحاجة إلى Mac. ستحصل على الحسابات والمخططات والتنبيهات نفسها، إلى جانب ويدجت الشاشة الرئيسية وشاشة القفل ومضاعفات على ساعتك، وكلها متزامنة عبر iCloud.</span><span class="only-ios">يحصل iPad على التطبيق الكامل على شاشته الكبيرة، وتعرض ساعتك حدودك على أي واجهة، ويُبقيها تطبيق Mac في شريط القوائم. وكل شيء يتزامن عبر حساب iCloud الخاص بك.</span></p></div>
@@ -618,8 +613,8 @@
         </footer>
     </main>
 
-    <script src="../site.js?v=4.10.0" defer></script>
+    <script src="../site.js?v=4.11.0" defer></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-    <script src="../build.js?v=4.9.0" defer></script>
+    <script src="../build.js?v=4.11.0" defer></script>
 </body>
 </html>
