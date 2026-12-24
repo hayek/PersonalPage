@@ -12,6 +12,7 @@ This is a static landing page for "Usage: AI Limits & Alerts" (short name "Usage
 - The app is "Usage: AI Limits & Alerts" in titles, structured data and first mentions, "Usage" in running text.
 - Provider names (Claude, ChatGPT, Gemini, Antigravity, their companies) stay out of page titles, headings, meta titles, alts and slogans of the app's pages. They may appear as plain text in the "Supported services" list, the FAQ, the privacy policy and a factual sentence that needs them. Blog guides about a service's limits keep their subject in the title.
 - Pictures show no provider, model or plan-tier name and no old app name (one account, "Personal · Pro"); they come from the app repo's `marketing/app-store-shots/neutral-captures/{mac,ios}/en/`. The popover's rounded frame and arrow are added around the capture. Never caption a one-account picture as several accounts.
+- `/usage/` and `/usage/privacy/` (repo root `usage/`) are copies of the landing page and the privacy policy for the App Store listing's links, so the address has no provider name. After changing either page run `python3 usage/build.py` from the repo root; never edit the copies.
 - No provider logos in any picture. Keep the "Supported services" list (`#supported-services` under the hero: the store text points to it) and the independence disclaimer beside it and in every footer.
 
 **Static Site Structure:**
