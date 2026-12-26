@@ -35,7 +35,7 @@
       "type": "news"
     },
     {
-      "enabled": true,
+      "enabled": false,
       "startDate": "2026-12-21",
       "endDate": "2027-01-03",
       "startHour": null,
