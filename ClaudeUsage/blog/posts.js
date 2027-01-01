@@ -22,7 +22,7 @@ const BLOG_POSTS = [
         title: 'Claude holiday usage promotion: 2x usage until January 3',
         date: '2026-12-21',
         tags: ['news', 'limits', 'offers'],
-        excerpt: 'Until January 3, Claude usage counts half toward your 5-hour and weekly limits on Pro, Max, Ultra and Team. Who gets it, what it leaves out, and the free reset that expires December 24.',
+        excerpt: 'Until January 3, Claude usage counts half toward your 5-hour and weekly limits on Pro, Max, Ultra and Team. Who gets it, what it leaves out, and the free reset that expired December 24.',
     },
     {
         // not a blog page: the entry links to the What's New page (url is relative to /ClaudeUsage/)
